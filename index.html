@@ -72,6 +72,7 @@ footer{color:var(--muted);font-size:13px;margin-top:56px;}
 </div>
 <script>
 const CO={
+Sber:"#21A038",Milgram:"#D78A54",Decagon:"#C8ACF0",
 "Hon Hai Research Institute":"#C65D45",
 Amini:"#418C6F",LlamaIndex:"#A855F7",
 NIO:"#00A99D","Sand.ai":"#C48757","Retro Diffusion":"#fb923c","Spellbrush / Midjourney":"#a78bfa","Illuin Technology":"#6478D3","Neuphonic":"#53BDA5","Mind Lab":"#DDA0DD","RadixArk":"#D97757","higurashi":"#85C7A3","Institute of Foundation Models":"#5AA9E6","Shizuku AI":"#B39DDB","Metric AI Lab":"#E6B85C","NeuML":"#90BE6D","Hugging Face":"#FFD21E","Reson8":"#56CFE1",
@@ -121,11 +122,14 @@ const MODELS=[
 ["glm-5-3-flash-dfly2-b6","GLM-5.3-Flash-DFly2-B6","Tencent","2026-11-26",1],
 ["ming-image-0-2-design","Ming-Image-0.2-Design","Ant Group","2026-11-26",1],
 ["ming-image-0-2-design-layer","Ming-Image-0.2-Design-Layer","Ant Group","2026-11-26",0],
+["gigachat-4-708b","GigaChat 4 708B","Sber","2026-11-26",1],
+["gigachat-4-37b","GigaChat 4 37B","Sber","2026-11-26",1],
 ["mellum2-1-instruct","Mellum2.1 Instruct","JetBrains","2026-11-25",1],
 ["nio-worldmodel-3-0","NIO WorldModel 3.0","NIO","2026-11-25",0],
 ["amazon-transcribe-turbo","Amazon Transcribe Turbo","Amazon","2026-11-25",0],
 ["sakana-namazu-small","Sakana Namazu Small","Sakana AI","2026-11-25",0],
 ["soma-1x-lite","Soma-1X Lite","Amini","2026-11-25",1],
+["drex-max-v1-2","Drex Max v1.2","Nace.AI","2026-11-25",0],
 ["swe-2-1-cyber","SWE-2.1 Cyber","Cognition","2026-11-24",0],
 ["swe-2-1","SWE-2.1","Cognition","2026-11-24",0],
 ["gradium-tts-beta-202611","gradium-tts-beta-202611","Gradium","2026-11-24",0],
@@ -141,6 +145,8 @@ const MODELS=[
 ["hy-mt3-7b","Hy-MT3-7B","Tencent","2026-11-24",1],
 ["hy-mt3-30b-a3b","Hy-MT3-30B-A3B","Tencent","2026-11-24",1],
 ["indra-ocr-1-2","Indra OCR 1.2","Datalab","2026-11-24",1],
+["nam-shub-v2-0","Nam-Shub v2.0","Milgram","2026-11-24",0],
+["decibel-30b-a3b-v0","Decibel-30B-A3B-v0","Decagon","2026-11-24",1],
 ["gpt-6-2-november-23","GPT-6.2 (November 23)","OpenAI","2026-11-23",0],
 ["glm-5-4","GLM-5.4","Z.AI","2026-11-23",0],
 ["qwen-audio-3-1-live","Qwen-Audio-3.1-Live","Alibaba","2026-11-23",0],
@@ -467,6 +473,7 @@ const MODELS=[
 ["swe-2","SWE-2","Cognition","2026-09-10",0],
 ["north-small-translate","North Small Translate","Cohere","2026-09-10",1],
 ["nasa-ibm-lunar-fm","NASA-IBM Lunar Foundation Model","IBM","2026-09-10",1],
+["gigachat-3-5-reasoning","GigaChat 3.5 Reasoning","Sber","2026-09-10",1],
 ["suno-v6","Suno v6","Suno","2026-09-09",0],
 ["persimmon","Persimmon","humans&","2026-09-09",0],
 ["auk","AuK","Tencent","2026-09-09",1],
@@ -711,6 +718,12 @@ const MODELS=[
 ["gpt-1","GPT-1","OpenAI","2018-06-11",1],
 ];
 const ANN={
+"gigachat-3-5-reasoning":"https://giga.chat/blog/en/posts/gigachat-3-5-reasoning",
+"decibel-30b-a3b-v0":"https://decagon.ai/blog/audiodecisionbench-and-decibel",
+"nam-shub-v2-0":"https://blog.milgram.dev/coming-out-of-stealth-with-nam-shub-and-medusa/",
+"drex-max-v1-2":"https://www.nace.ai/blog/introducing-drex-max-v1-2",
+"gigachat-4-37b":"https://giga.chat/blog/posts/gigachat-4",
+"gigachat-4-708b":"https://giga.chat/blog/posts/gigachat-4",
 "qwen-sea-lion-ocr-4b":"https://sea-lion.ai/blog/introducing-qwen-sea-lion-ocr-4b/",
 "indra-ocr-1-2":"https://www.datalab.to/blog/indra-ocr-1-2",
 "robotracker":"https://allenai.org/blog/robotrack",

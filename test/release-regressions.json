@@ -713,5 +713,71 @@
     ],
     "announcement": "https://allenai.org/blog/robotrack",
     "evidence": "Named point-tracking fine-tune. Original publisher announcement and GitHub news agree November23; November18 weight/repo timestamp is not announcement. Public downloadable checkpoint."
+  },
+  {
+    "row": [
+      "gigachat-4-708b",
+      "GigaChat 4 708B",
+      "Sber",
+      "2026-11-26",
+      1
+    ],
+    "announcement": "https://giga.chat/blog/posts/gigachat-4",
+    "evidence": "Official November26 introduction of two trained models; earlier third-party serving leaks are not publisher announcements. Public checkpoints verified; 37B noncommercial is still open weights."
+  },
+  {
+    "row": [
+      "gigachat-4-37b",
+      "GigaChat 4 37B",
+      "Sber",
+      "2026-11-26",
+      1
+    ],
+    "announcement": "https://giga.chat/blog/posts/gigachat-4",
+    "evidence": "Official November26 introduction of two trained models; earlier third-party serving leaks are not publisher announcements. Public checkpoints verified; 37B noncommercial is still open weights."
+  },
+  {
+    "row": [
+      "drex-max-v1-2",
+      "Drex Max v1.2",
+      "Nace.AI",
+      "2026-11-25",
+      0
+    ],
+    "announcement": "https://www.nace.ai/blog/introducing-drex-max-v1-2",
+    "evidence": "Named new checkpoint merges Max and Finance training; served through existing aliases. Hosted release; only prior Drex2 weights are linked."
+  },
+  {
+    "row": [
+      "nam-shub-v2-0",
+      "Nam-Shub v2.0",
+      "Milgram",
+      "2026-11-24",
+      0
+    ],
+    "announcement": "https://blog.milgram.dev/coming-out-of-stealth-with-nam-shub-and-medusa/",
+    "evidence": "Named proprietary hybrid safety model pretrained from scratch, publicly announced November24. Known publisher Milgram, not unknown stealth provider."
+  },
+  {
+    "row": [
+      "decibel-30b-a3b-v0",
+      "Decibel-30B-A3B-v0",
+      "Decagon",
+      "2026-11-24",
+      1
+    ],
+    "announcement": "https://decagon.ai/blog/audiodecisionbench-and-decibel",
+    "evidence": "Named trained audio/text decision fine-tune; November24 publisher announcement links to public Apache2 weights."
+  },
+  {
+    "row": [
+      "gigachat-3-5-reasoning",
+      "GigaChat 3.5 Reasoning",
+      "Sber",
+      "2026-09-10",
+      1
+    ],
+    "announcement": "https://giga.chat/blog/en/posts/gigachat-3-5-reasoning",
+    "evidence": "Gap backfill: September10 publisher announcement introduces online-RL reasoning model and links public weights; no repository creation date used."
   }
 ]
