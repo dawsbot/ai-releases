@@ -779,5 +779,60 @@
     ],
     "announcement": "https://giga.chat/blog/en/posts/gigachat-3-5-reasoning",
     "evidence": "Gap backfill: September10 publisher announcement introduces online-RL reasoning model and links public weights; no repository creation date used."
+  },
+  {
+    "row": [
+      "gigaam-v4",
+      "GigaAM-v4",
+      "Sber",
+      "2026-11-27",
+      1
+    ],
+    "announcement": "https://giga.chat/blog/posts/giga-am-v4",
+    "evidence": "November 27 publisher announcement introduces the new acoustic model; publisher links its GitHub and ai-sage Hugging Face collection, where public weights and MIT license are verified. Resolves the prior audit missing-day candidate."
+  },
+  {
+    "row": [
+      "gigaam-multilingual-v2",
+      "GigaAM Multilingual-v2",
+      "Sber",
+      "2026-11-27",
+      1
+    ],
+    "announcement": "https://giga.chat/blog/posts/giga-am-v4",
+    "evidence": "November 27 publisher announcement introduces the new 21-language acoustic model; publisher-linked ai-sage model card verifies downloadable MIT weights. Resolves the prior audit missing-day candidate."
+  },
+  {
+    "row": [
+      "kandinsky-6-5-video",
+      "Kandinsky 6.5 Video",
+      "Kandinsky Lab",
+      "2026-11-26",
+      0
+    ],
+    "announcement": "https://sber.pro/publication/sber-predstavil-novuyu-flagmanskuyu-model-gigachat-4-i-eschyo-ryad-ii-reshenii/",
+    "evidence": "Sber-owned SberPro announces named image/video generation models on November 26, with datePublished 2026-11-26T09:00:00.636Z. Hosted in GigaChat; no 6.5 weights published. Separate Super Resolution weights are not the 6.5 generation models. Publisher ownership confirmed by sber.pro/policies/policy-leadform/."
+  },
+  {
+    "row": [
+      "kandinsky-6-5-image",
+      "Kandinsky 6.5 Image",
+      "Kandinsky Lab",
+      "2026-11-26",
+      0
+    ],
+    "announcement": "https://sber.pro/publication/sber-predstavil-novuyu-flagmanskuyu-model-gigachat-4-i-eschyo-ryad-ii-reshenii/",
+    "evidence": "Same November 26 first-party announcement and metadata; named hosted image model, distinct from ImageSR 2.0 open upscaler. Preserve the existing Kandinsky Lab provider grouping."
+  },
+  {
+    "row": [
+      "xing4-1-preview",
+      "Xing4.1-Preview",
+      "China Telecom AI",
+      "2026-11-23",
+      1
+    ],
+    "announcement": "https://github.com/XingChen-AGI/Xing4.1-Preview",
+    "evidence": "Publisher README Latest Updates explicitly dates open-source announcement November 23; organization profile repeats release date. November 25 tracker date is later weight availability. Earlier November 17 paper v1 describes unnamed 285B training but does not name Xing4.1-Preview. Ownership corroborated by China Telecom corporate TeleAI product and research pages, organization chinatelecom.cn email and cross-linked model repository. Apache-2.0 public weights verified."
   }
 ]
