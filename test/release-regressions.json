@@ -834,5 +834,325 @@
     ],
     "announcement": "https://github.com/XingChen-AGI/Xing4.1-Preview",
     "evidence": "Publisher README Latest Updates explicitly dates open-source announcement November 23; organization profile repeats release date. November 25 tracker date is later weight availability. Earlier November 17 paper v1 describes unnamed 285B training but does not name Xing4.1-Preview. Ownership corroborated by China Telecom corporate TeleAI product and research pages, organization chinatelecom.cn email and cross-linked model repository. Apache-2.0 public weights verified."
+  },
+  {
+    "row": [
+      "mistral-multimodal-embed",
+      "Mistral Multimodal Embed",
+      "Mistral",
+      "2026-11-30",
+      1
+    ],
+    "announcement": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "evidence": "Publisher dated launch, links official Apache-2.0 Hugging Face weights; Clipstral is its codename, not a second model.",
+    "evidence_excerpts": [
+      {
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "excerpt": "November 30, 2026; Introducing Mistral Multimodal Embed"
+      },
+      {
+        "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B/raw/main/README.md",
+        "excerpt": "license: apache-2.0; Mistral Multimodal Embed - Clipstral"
+      }
+    ]
+  },
+  {
+    "row": [
+      "seed-audio-1-5",
+      "Seed Audio 1.5",
+      "ByteDance",
+      "2026-11-30",
+      0
+    ],
+    "announcement": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+    "evidence": "Dated publisher announcement introduces next-generation hosted audio model, available on Dreamina; no public weights announced.",
+    "evidence_excerpts": [
+      {
+        "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+        "excerpt": "2026-11-30; Today, we are introducing Seed Audio 1.5, our next-generation audio creation model."
+      }
+    ]
+  },
+  {
+    "row": [
+      "olmicro-275m-base",
+      "Olmicro 275M Base",
+      "Ai2",
+      "2026-11-30",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/olmicro",
+    "evidence": "Publisher dated suite announcement links official collection. Individual model API verifies ungated public model.safetensors and Apache-2.0. Final named base checkpoint, not intermediate training states.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/olmicro",
+        "excerpt": "November 30, 2026; a suite of five fully open base language models"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/olmicro-275m-base",
+        "excerpt": "private: false; gated: false; license: apache-2.0; model.safetensors"
+      }
+    ]
+  },
+  {
+    "row": [
+      "olmicro-450m-base",
+      "Olmicro 450M Base",
+      "Ai2",
+      "2026-11-30",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/olmicro",
+    "evidence": "Publisher dated suite announcement links official collection. Individual model API verifies ungated public model.safetensors and Apache-2.0. Final named base checkpoint, not intermediate training states.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/olmicro",
+        "excerpt": "November 30, 2026; a suite of five fully open base language models"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/olmicro-450m-base",
+        "excerpt": "private: false; gated: false; license: apache-2.0; model.safetensors"
+      }
+    ]
+  },
+  {
+    "row": [
+      "olmicro-810m-base",
+      "Olmicro 810M Base",
+      "Ai2",
+      "2026-11-30",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/olmicro",
+    "evidence": "Publisher dated suite announcement links official collection. Individual model API verifies ungated public model.safetensors and Apache-2.0. Final named base checkpoint, not intermediate training states.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/olmicro",
+        "excerpt": "November 30, 2026; a suite of five fully open base language models"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/olmicro-810m-base",
+        "excerpt": "private: false; gated: false; license: apache-2.0; model.safetensors"
+      }
+    ]
+  },
+  {
+    "row": [
+      "olmicro-1-4b-base",
+      "Olmicro 1.4B Base",
+      "Ai2",
+      "2026-11-30",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/olmicro",
+    "evidence": "Publisher dated suite announcement links official collection. Individual model API verifies ungated public model.safetensors and Apache-2.0. Final named base checkpoint, not intermediate training states.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/olmicro",
+        "excerpt": "November 30, 2026; a suite of five fully open base language models"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/olmicro-1.4b-base",
+        "excerpt": "private: false; gated: false; license: apache-2.0; model.safetensors"
+      }
+    ]
+  },
+  {
+    "row": [
+      "olmicro-2-7b-base",
+      "Olmicro 2.7B Base",
+      "Ai2",
+      "2026-11-30",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/olmicro",
+    "evidence": "Publisher dated suite announcement links official collection. Individual model API verifies ungated public model.safetensors and Apache-2.0. Final named base checkpoint, not intermediate training states.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/olmicro",
+        "excerpt": "November 30, 2026; a suite of five fully open base language models"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/olmicro-2.7b-base",
+        "excerpt": "private: false; gated: false; license: apache-2.0; model.safetensors"
+      }
+    ]
+  },
+  {
+    "row": [
+      "step-5",
+      "Step 5",
+      "StepFun",
+      "2026-11-30",
+      0
+    ],
+    "announcement": "https://x.com/StepFun_ai/status/2127448226731311268",
+    "evidence": "Official account linked from platform.stepfun.ai; direct HTTP retrieval resolves web403. Post states availability November30 17:02 UTC (December1 in Asia). Official docs distinguish step-5 from step-5-preview; final weights not released.",
+    "evidence_excerpts": [
+      {
+        "url": "https://x.com/StepFun_ai/status/2127448226731311268",
+        "excerpt": "Step 5 is now available on @CommandCodeAI!; 5:02 PM · Nov 30, 2026"
+      },
+      {
+        "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+        "excerpt": "Step 5 is StepFun’s latest flagship model for agentic work."
+      }
+    ]
+  },
+  {
+    "row": [
+      "hy3d-3-6",
+      "Hy3D 3.6",
+      "Tencent",
+      "2026-11-27",
+      0
+    ],
+    "announcement": "https://news.qq.com/rain/a/20261127A075JG00",
+    "evidence": "Tencent Cloud verified official account on Tencent-owned news.qq.com announces model November27. November30 English press release/social post is later expansion. Hosted TokenHub API, no 3.6 weights announced.",
+    "evidence_excerpts": [
+      {
+        "url": "https://news.qq.com/rain/a/20261127A075JG00",
+        "excerpt": "腾讯云官方账号; 2026-11-27 11:02; 今天，腾讯混元发布最新一代3D大模型 Hy3D 3.6"
+      }
+    ]
+  },
+  {
+    "row": [
+      "aure-v2",
+      "Aure v2",
+      "DeepL",
+      "2026-11-26",
+      0
+    ],
+    "announcement": "https://www.deepl.com/en/press-release/aure-v2",
+    "evidence": "Dated first-party announcement identifies new trained voice translation model deployed across hosted DeepL Voice and API. Named upgrade behind existing product surface qualifies. No downloadable weights announced.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.deepl.com/en/press-release/aure-v2",
+        "excerpt": "2026-11-26; DeepL introduces Aure v2, its fastest Voice AI translation model"
+      }
+    ]
+  },
+  {
+    "row": [
+      "aure",
+      "Aure",
+      "DeepL",
+      "2026-11-11",
+      0
+    ],
+    "announcement": "https://www.deepl.com/en/press-release/aure-voice-ai-model",
+    "evidence": "Dated first-party announcement identifies new trained voice translation model deployed across hosted DeepL Voice and API. Named upgrade behind existing product surface qualifies. No downloadable weights announced.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.deepl.com/en/press-release/aure-voice-ai-model",
+        "excerpt": "2026-11-11; DeepL unveils Aure, its most lifelike Voice AI translation model yet"
+      }
+    ]
+  },
+  {
+    "row": [
+      "wemm-ecom-0-8b",
+      "WeMM-Ecom-0.8B",
+      "Tencent",
+      "2026-11-25",
+      1
+    ],
+    "announcement": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+    "evidence": "WeChat official site links Weixin_WeChat; its November25 announcement names all five newly trained multimodal sizes. Tencent GitHub links official HF models; API confirms public ungated Apache2 safetensors. Resolves prior missing-date candidates.",
+    "evidence_excerpts": [
+      {
+        "url": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+        "excerpt": "meet WeMM-Ecom, our new open-source multimodal model family; 2:32 AM · Nov 25, 2026"
+      },
+      {
+        "url": "https://huggingface.co/api/models/tencent/WeMM-Ecom-0.8B",
+        "excerpt": "private: false; gated: false; license: apache-2.0; safetensors weights"
+      }
+    ]
+  },
+  {
+    "row": [
+      "wemm-ecom-2b",
+      "WeMM-Ecom-2B",
+      "Tencent",
+      "2026-11-25",
+      1
+    ],
+    "announcement": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+    "evidence": "WeChat official site links Weixin_WeChat; its November25 announcement names all five newly trained multimodal sizes. Tencent GitHub links official HF models; API confirms public ungated Apache2 safetensors. Resolves prior missing-date candidates.",
+    "evidence_excerpts": [
+      {
+        "url": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+        "excerpt": "meet WeMM-Ecom, our new open-source multimodal model family; 2:32 AM · Nov 25, 2026"
+      },
+      {
+        "url": "https://huggingface.co/api/models/tencent/WeMM-Ecom-2B",
+        "excerpt": "private: false; gated: false; license: apache-2.0; safetensors weights"
+      }
+    ]
+  },
+  {
+    "row": [
+      "wemm-ecom-4b",
+      "WeMM-Ecom-4B",
+      "Tencent",
+      "2026-11-25",
+      1
+    ],
+    "announcement": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+    "evidence": "WeChat official site links Weixin_WeChat; its November25 announcement names all five newly trained multimodal sizes. Tencent GitHub links official HF models; API confirms public ungated Apache2 safetensors. Resolves prior missing-date candidates.",
+    "evidence_excerpts": [
+      {
+        "url": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+        "excerpt": "meet WeMM-Ecom, our new open-source multimodal model family; 2:32 AM · Nov 25, 2026"
+      },
+      {
+        "url": "https://huggingface.co/api/models/tencent/WeMM-Ecom-4B",
+        "excerpt": "private: false; gated: false; license: apache-2.0; safetensors weights"
+      }
+    ]
+  },
+  {
+    "row": [
+      "wemm-ecom-9b",
+      "WeMM-Ecom-9B",
+      "Tencent",
+      "2026-11-25",
+      1
+    ],
+    "announcement": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+    "evidence": "WeChat official site links Weixin_WeChat; its November25 announcement names all five newly trained multimodal sizes. Tencent GitHub links official HF models; API confirms public ungated Apache2 safetensors. Resolves prior missing-date candidates.",
+    "evidence_excerpts": [
+      {
+        "url": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+        "excerpt": "meet WeMM-Ecom, our new open-source multimodal model family; 2:32 AM · Nov 25, 2026"
+      },
+      {
+        "url": "https://huggingface.co/api/models/tencent/WeMM-Ecom-9B",
+        "excerpt": "private: false; gated: false; license: apache-2.0; safetensors weights"
+      }
+    ]
+  },
+  {
+    "row": [
+      "wemm-ecom-35b-a3b",
+      "WeMM-Ecom-35B-A3B",
+      "Tencent",
+      "2026-11-25",
+      1
+    ],
+    "announcement": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+    "evidence": "WeChat official site links Weixin_WeChat; its November25 announcement names all five newly trained multimodal sizes. Tencent GitHub links official HF models; API confirms public ungated Apache2 safetensors. Resolves prior missing-date candidates.",
+    "evidence_excerpts": [
+      {
+        "url": "https://x.com/Weixin_WeChat/status/2125417330008285216",
+        "excerpt": "meet WeMM-Ecom, our new open-source multimodal model family; 2:32 AM · Nov 25, 2026"
+      },
+      {
+        "url": "https://huggingface.co/api/models/tencent/WeMM-Ecom-35B-A3B",
+        "excerpt": "private: false; gated: false; license: apache-2.0; safetensors weights"
+      }
+    ]
   }
 ]
