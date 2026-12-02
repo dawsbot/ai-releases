@@ -1154,5 +1154,290 @@
         "excerpt": "private: false; gated: false; license: apache-2.0; safetensors weights"
       }
     ]
+  },
+  {
+    "row": [
+      "amazon-ergo-1-0",
+      "Amazon Ergo-1.0",
+      "Amazon",
+      "2026-12-01",
+      1
+    ],
+    "announcement": "https://www.aboutamazon.com/amazon-ergo",
+    "evidence": "Dated original launch; AWS model card confirms version and links downloadable official weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "excerpt": "December 01, 2026; Today we are introducing Amazon Ergo"
+      },
+      {
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "excerpt": "Amazon Ergo-1.0; Model launch date: December 1, 2026; Open weights"
+      },
+      {
+        "url": "https://huggingface.co/api/models/Amazon-FMR/Ergo",
+        "excerpt": "gated: false; model-00001-of-00065.safetensors"
+      }
+    ]
+  },
+  {
+    "row": [
+      "dr-tulu2-4b",
+      "DR-Tulu2-4B",
+      "Ai2",
+      "2026-12-01",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/dr-tulu2",
+    "evidence": "Dated publisher introduction of named RL-trained 4B model; official Apache-2.0 weights verified.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/dr-tulu2",
+        "excerpt": "December 1, 2026; Today we’re releasing DR Tulu 2; DR-Tulu2-4B"
+      },
+      {
+        "url": "https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/README.md",
+        "excerpt": "license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/DR-Tulu2-4B",
+        "excerpt": "gated: false; model-00001-of-00002.safetensors"
+      }
+    ]
+  },
+  {
+    "row": [
+      "t-decision-1-0-8b",
+      "T-Decision-1-0.8B",
+      "T-Tech",
+      "2026-12-01",
+      1
+    ],
+    "announcement": "https://huggingface.co/blog/t-tech/t-decision-1",
+    "evidence": "Substantive full-parameter Qwen fine-tune, not a repackaging. Publisher authors and organization corroborated by their T-Tech EACL paper linking the same HF namespace; badge alone not relied upon. Five BF16 checkpoints verified.",
+    "evidence_excerpts": [
+      {
+        "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+        "excerpt": "Published December 1, 2026"
+      },
+      {
+        "url": "https://huggingface.co/t-tech/T-Decision-1-0.8B/raw/main/README.md",
+        "excerpt": "license: apache-2.0; base_model_relation: finetune"
+      },
+      {
+        "url": "https://huggingface.co/api/models/t-tech/T-Decision-1-0.8B",
+        "excerpt": "gated: false; safetensors weights"
+      }
+    ]
+  },
+  {
+    "row": [
+      "t-decision-1-2b",
+      "T-Decision-1-2B",
+      "T-Tech",
+      "2026-12-01",
+      1
+    ],
+    "announcement": "https://huggingface.co/blog/t-tech/t-decision-1",
+    "evidence": "Substantive full-parameter Qwen fine-tune, not a repackaging. Publisher authors and organization corroborated by their T-Tech EACL paper linking the same HF namespace; badge alone not relied upon. Five BF16 checkpoints verified.",
+    "evidence_excerpts": [
+      {
+        "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+        "excerpt": "Published December 1, 2026"
+      },
+      {
+        "url": "https://huggingface.co/t-tech/T-Decision-1-2B/raw/main/README.md",
+        "excerpt": "license: apache-2.0; base_model_relation: finetune"
+      },
+      {
+        "url": "https://huggingface.co/api/models/t-tech/T-Decision-1-2B",
+        "excerpt": "gated: false; safetensors weights"
+      }
+    ]
+  },
+  {
+    "row": [
+      "t-decision-1-4b",
+      "T-Decision-1-4B",
+      "T-Tech",
+      "2026-12-01",
+      1
+    ],
+    "announcement": "https://huggingface.co/blog/t-tech/t-decision-1",
+    "evidence": "Substantive full-parameter Qwen fine-tune, not a repackaging. Publisher authors and organization corroborated by their T-Tech EACL paper linking the same HF namespace; badge alone not relied upon. Five BF16 checkpoints verified.",
+    "evidence_excerpts": [
+      {
+        "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+        "excerpt": "Published December 1, 2026"
+      },
+      {
+        "url": "https://huggingface.co/t-tech/T-Decision-1-4B/raw/main/README.md",
+        "excerpt": "license: apache-2.0; base_model_relation: finetune"
+      },
+      {
+        "url": "https://huggingface.co/api/models/t-tech/T-Decision-1-4B",
+        "excerpt": "gated: false; safetensors weights"
+      }
+    ]
+  },
+  {
+    "row": [
+      "t-decision-1-9b",
+      "T-Decision-1-9B",
+      "T-Tech",
+      "2026-12-01",
+      1
+    ],
+    "announcement": "https://huggingface.co/blog/t-tech/t-decision-1",
+    "evidence": "Substantive full-parameter Qwen fine-tune, not a repackaging. Publisher authors and organization corroborated by their T-Tech EACL paper linking the same HF namespace; badge alone not relied upon. Five BF16 checkpoints verified.",
+    "evidence_excerpts": [
+      {
+        "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+        "excerpt": "Published December 1, 2026"
+      },
+      {
+        "url": "https://huggingface.co/t-tech/T-Decision-1-9B/raw/main/README.md",
+        "excerpt": "license: apache-2.0; base_model_relation: finetune"
+      },
+      {
+        "url": "https://huggingface.co/api/models/t-tech/T-Decision-1-9B",
+        "excerpt": "gated: false; safetensors weights"
+      }
+    ]
+  },
+  {
+    "row": [
+      "t-decision-1-27b",
+      "T-Decision-1-27B",
+      "T-Tech",
+      "2026-12-01",
+      1
+    ],
+    "announcement": "https://huggingface.co/blog/t-tech/t-decision-1",
+    "evidence": "Substantive full-parameter Qwen fine-tune, not a repackaging. Publisher authors and organization corroborated by their T-Tech EACL paper linking the same HF namespace; badge alone not relied upon. Five BF16 checkpoints verified.",
+    "evidence_excerpts": [
+      {
+        "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+        "excerpt": "Published December 1, 2026"
+      },
+      {
+        "url": "https://huggingface.co/t-tech/T-Decision-1-27B/raw/main/README.md",
+        "excerpt": "license: apache-2.0; base_model_relation: finetune"
+      },
+      {
+        "url": "https://huggingface.co/api/models/t-tech/T-Decision-1-27B",
+        "excerpt": "gated: false; safetensors weights"
+      }
+    ]
+  },
+  {
+    "row": [
+      "nemotron-4-super",
+      "Nemotron 4 Super",
+      "NVIDIA",
+      "2026-12-01",
+      0
+    ],
+    "announcement": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "evidence": "Named public model announcement in scope although weights are future: Super early 2027, Ultra/Lightning follow; Decision later December. Flag 0 means no downloadable weights verified today, not a claim of permanent proprietary licensing.",
+    "evidence_excerpts": [
+      {
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "excerpt": "December 1, 2026; coming in early 2027"
+      }
+    ]
+  },
+  {
+    "row": [
+      "nemotron-4-ultra",
+      "Nemotron 4 Ultra",
+      "NVIDIA",
+      "2026-12-01",
+      0
+    ],
+    "announcement": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "evidence": "Named public model announcement in scope although weights are future: Super early 2027, Ultra/Lightning follow; Decision later December. Flag 0 means no downloadable weights verified today, not a claim of permanent proprietary licensing.",
+    "evidence_excerpts": [
+      {
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "excerpt": "followed by Ultra and Lightning models"
+      }
+    ]
+  },
+  {
+    "row": [
+      "nemotron-4-lightning",
+      "Nemotron 4 Lightning",
+      "NVIDIA",
+      "2026-12-01",
+      0
+    ],
+    "announcement": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "evidence": "Named public model announcement in scope although weights are future: Super early 2027, Ultra/Lightning follow; Decision later December. Flag 0 means no downloadable weights verified today, not a claim of permanent proprietary licensing.",
+    "evidence_excerpts": [
+      {
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "excerpt": "followed by Ultra and Lightning models"
+      }
+    ]
+  },
+  {
+    "row": [
+      "nemotron-3-5-decision",
+      "Nemotron 3.5 Decision",
+      "NVIDIA",
+      "2026-12-01",
+      0
+    ],
+    "announcement": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "evidence": "Named public model announcement in scope although weights are future: Super early 2027, Ultra/Lightning follow; Decision later December. Flag 0 means no downloadable weights verified today, not a claim of permanent proprietary licensing.",
+    "evidence_excerpts": [
+      {
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "excerpt": "Available later this month, Nemotron 3.5 Decision"
+      }
+    ]
+  },
+  {
+    "row": [
+      "granite-vision-5-0-4b",
+      "Granite Vision 5.0 4B",
+      "IBM",
+      "2026-11-30",
+      1
+    ],
+    "announcement": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+    "evidence": "Original dated IBM introduction, model-card release date and Apache-2.0 downloadable weights agree. Repository creation/weight-upload dates not substituted.",
+    "evidence_excerpts": [
+      {
+        "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+        "excerpt": "30 Nov 2026; Granite Vision 5.0 4B; Apache 2.0"
+      },
+      {
+        "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/raw/main/README.md",
+        "excerpt": "Release Date: November 30, 2026; License: Apache 2.0"
+      }
+    ]
+  },
+  {
+    "row": [
+      "gr00t-2",
+      "GR00T 2",
+      "NVIDIA",
+      "2026-11-09",
+      0
+    ],
+    "announcement": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+    "evidence": "Repaired carried missed release: original November9 publisher introduction precedes December1 recap. Project still labels code available in December; no public weights verified, hence 0.",
+    "evidence_excerpts": [
+      {
+        "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+        "excerpt": "November 9, 2026; NVIDIA is introducing GR00T 2"
+      },
+      {
+        "url": "https://research.nvidia.com/labs/gear/gr00t-2/",
+        "excerpt": "Code Available in December"
+      }
+    ]
   }
 ]
