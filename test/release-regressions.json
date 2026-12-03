@@ -1439,5 +1439,423 @@
         "excerpt": "Code Available in December"
       }
     ]
+  },
+  {
+    "row": [
+      "gemini-4-live",
+      "Gemini 4 Live",
+      "Google",
+      "2026-12-02",
+      0
+    ],
+    "announcement": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "evidence": "Original announcement and same-day Gemini API changelog; hosted models, no released weights. Thinking levels are settings, not distinct models.",
+    "evidence_excerpts": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "excerpt": "Dec 02, 2026; Today we're announcing Gemini 4 Live and Gemini 4 Live Translate."
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "excerpt": "For developers:"
+      }
+    ]
+  },
+  {
+    "row": [
+      "gemini-4-live-translate",
+      "Gemini 4 Live Translate",
+      "Google",
+      "2026-12-02",
+      0
+    ],
+    "announcement": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "evidence": "Original announcement and same-day Gemini API changelog; hosted models, no released weights. Thinking levels are settings, not distinct models.",
+    "evidence_excerpts": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "excerpt": "Dec 02, 2026; Today we're announcing Gemini 4 Live and Gemini 4 Live Translate."
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "excerpt": "For developers:"
+      }
+    ]
+  },
+  {
+    "row": [
+      "fish-audio-s3-pro",
+      "S3 Pro",
+      "Fish Audio",
+      "2026-12-02",
+      0
+    ],
+    "announcement": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+    "evidence": "Dated official model changelog announces API-only models. Free tier is the same S3 Pro weights and is excluded separately.",
+    "evidence_excerpts": [
+      {
+        "url": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+        "excerpt": "December 2, 2026; Fish Audio S3 Pro; Our most capable text-to-speech model"
+      },
+      {
+        "url": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+        "excerpt": "Transcribe 2 is our recommended speech-to-text series. transcribe-2-pro; transcribe-stream-2"
+      }
+    ]
+  },
+  {
+    "row": [
+      "fish-transcribe-stream-2",
+      "Transcribe Stream 2",
+      "Fish Audio",
+      "2026-12-02",
+      0
+    ],
+    "announcement": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+    "evidence": "Dated official model changelog announces API-only models. Free tier is the same S3 Pro weights and is excluded separately.",
+    "evidence_excerpts": [
+      {
+        "url": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+        "excerpt": "December 2, 2026; Fish Audio S3 Pro; Our most capable text-to-speech model"
+      },
+      {
+        "url": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+        "excerpt": "Transcribe 2 is our recommended speech-to-text series. transcribe-2-pro; transcribe-stream-2"
+      }
+    ]
+  },
+  {
+    "row": [
+      "fish-transcribe-2-pro",
+      "Transcribe 2 Pro",
+      "Fish Audio",
+      "2026-12-02",
+      0
+    ],
+    "announcement": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+    "evidence": "Dated official model changelog announces API-only models. Free tier is the same S3 Pro weights and is excluded separately.",
+    "evidence_excerpts": [
+      {
+        "url": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+        "excerpt": "December 2, 2026; Fish Audio S3 Pro; Our most capable text-to-speech model"
+      },
+      {
+        "url": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+        "excerpt": "Transcribe 2 is our recommended speech-to-text series. transcribe-2-pro; transcribe-stream-2"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb2-4b",
+      "MolmoWeb2-4B",
+      "Ai2",
+      "2026-12-02",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Original family announcement releases weights and training recipe; publisher-linked GitHub and model cards enumerate named final RL and both trained SFT checkpoints. All named research fine-tunes included.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "excerpt": "December 2, 2026; We’re releasing model weights and training data for three sizes"
+      },
+      {
+        "url": "https://huggingface.co/allenai/molmoweb2_4B/raw/main/README.md",
+        "excerpt": "# MolmoWeb2-4B; license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/molmoweb2_4B",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb2-4b-stage1",
+      "MolmoWeb2-4B (Stage 1 SFT)",
+      "Ai2",
+      "2026-12-02",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Original family announcement releases weights and training recipe; publisher-linked GitHub and model cards enumerate named final RL and both trained SFT checkpoints. All named research fine-tunes included.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "excerpt": "December 2, 2026; We’re releasing model weights and training data for three sizes"
+      },
+      {
+        "url": "https://huggingface.co/allenai/molmoweb2_4B_stage1/raw/main/README.md",
+        "excerpt": "# MolmoWeb2-4B (Stage 1 SFT); license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/molmoweb2_4B_stage1",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb2-4b-stage2",
+      "MolmoWeb2-4B (Stage 2 SFT)",
+      "Ai2",
+      "2026-12-02",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Original family announcement releases weights and training recipe; publisher-linked GitHub and model cards enumerate named final RL and both trained SFT checkpoints. All named research fine-tunes included.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "excerpt": "December 2, 2026; We’re releasing model weights and training data for three sizes"
+      },
+      {
+        "url": "https://huggingface.co/allenai/molmoweb2_4B_stage2/raw/main/README.md",
+        "excerpt": "# MolmoWeb2-4B (Stage 2 SFT); license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/molmoweb2_4B_stage2",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb2-9b",
+      "MolmoWeb2-9B",
+      "Ai2",
+      "2026-12-02",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Original family announcement releases weights and training recipe; publisher-linked GitHub and model cards enumerate named final RL and both trained SFT checkpoints. All named research fine-tunes included.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "excerpt": "December 2, 2026; We’re releasing model weights and training data for three sizes"
+      },
+      {
+        "url": "https://huggingface.co/allenai/molmoweb2_9B/raw/main/README.md",
+        "excerpt": "# MolmoWeb2-9B; license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/molmoweb2_9B",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb2-9b-stage1",
+      "MolmoWeb2-9B (Stage 1 SFT)",
+      "Ai2",
+      "2026-12-02",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Original family announcement releases weights and training recipe; publisher-linked GitHub and model cards enumerate named final RL and both trained SFT checkpoints. All named research fine-tunes included.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "excerpt": "December 2, 2026; We’re releasing model weights and training data for three sizes"
+      },
+      {
+        "url": "https://huggingface.co/allenai/molmoweb2_9B_stage1/raw/main/README.md",
+        "excerpt": "# MolmoWeb2-9B (Stage 1 SFT); license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/molmoweb2_9B_stage1",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb2-9b-stage2",
+      "MolmoWeb2-9B (Stage 2 SFT)",
+      "Ai2",
+      "2026-12-02",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Original family announcement releases weights and training recipe; publisher-linked GitHub and model cards enumerate named final RL and both trained SFT checkpoints. All named research fine-tunes included.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "excerpt": "December 2, 2026; We’re releasing model weights and training data for three sizes"
+      },
+      {
+        "url": "https://huggingface.co/allenai/molmoweb2_9B_stage2/raw/main/README.md",
+        "excerpt": "# MolmoWeb2-9B (Stage 2 SFT); license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/molmoweb2_9B_stage2",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb2-27b",
+      "MolmoWeb2-27B",
+      "Ai2",
+      "2026-12-02",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Original family announcement releases weights and training recipe; publisher-linked GitHub and model cards enumerate named final RL and both trained SFT checkpoints. All named research fine-tunes included.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "excerpt": "December 2, 2026; We’re releasing model weights and training data for three sizes"
+      },
+      {
+        "url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md",
+        "excerpt": "# MolmoWeb2-27B; license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/molmoweb2_27B",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb2-27b-stage1",
+      "MolmoWeb2-27B (Stage 1 SFT)",
+      "Ai2",
+      "2026-12-02",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Original family announcement releases weights and training recipe; publisher-linked GitHub and model cards enumerate named final RL and both trained SFT checkpoints. All named research fine-tunes included.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "excerpt": "December 2, 2026; We’re releasing model weights and training data for three sizes"
+      },
+      {
+        "url": "https://huggingface.co/allenai/molmoweb2_27B_stage1/raw/main/README.md",
+        "excerpt": "# MolmoWeb2-27B (Stage 1 SFT); license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/molmoweb2_27B_stage1",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb2-27b-stage2",
+      "MolmoWeb2-27B (Stage 2 SFT)",
+      "Ai2",
+      "2026-12-02",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Original family announcement releases weights and training recipe; publisher-linked GitHub and model cards enumerate named final RL and both trained SFT checkpoints. All named research fine-tunes included.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "excerpt": "December 2, 2026; We’re releasing model weights and training data for three sizes"
+      },
+      {
+        "url": "https://huggingface.co/allenai/molmoweb2_27B_stage2/raw/main/README.md",
+        "excerpt": "# MolmoWeb2-27B (Stage 2 SFT); license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/allenai/molmoweb2_27B_stage2",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "cellgemma",
+      "CellGemma",
+      "Google",
+      "2026-12-01",
+      1
+    ],
+    "announcement": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "evidence": "Named biological prediction model; official Google article links Google weights. Included under broad model scope.",
+    "evidence_excerpts": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "excerpt": "Dec 01, 2026; Today, we are introducing CellGemma"
+      },
+      {
+        "url": "https://huggingface.co/google/cellgemma-e4b/raw/main/README.md",
+        "excerpt": "license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/api/models/google/cellgemma-e4b",
+        "excerpt": "gated: false; safetensors weight files present"
+      }
+    ]
+  },
+  {
+    "row": [
+      "gpt-6-2-cyber",
+      "GPT-6.2 Cyber",
+      "OpenAI",
+      "2026-12-01",
+      0
+    ],
+    "announcement": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "evidence": "Named model publicly announced by publisher. Announcement date, not later availability or Academy recap date. No open weights released.",
+    "evidence_excerpts": [
+      {
+        "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "excerpt": "December 1, 2026"
+      },
+      {
+        "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "excerpt": "GPT‑6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use."
+      }
+    ]
+  },
+  {
+    "row": [
+      "tabpfn-4",
+      "TabPFN-4",
+      "Prior Labs",
+      "2026-12-01",
+      0
+    ],
+    "announcement": "https://priorlabs.ai/blog-posts/tabpfn-4",
+    "evidence": "New provider; trained tabular foundation model available through API; future weights not marked open today.",
+    "evidence_excerpts": [
+      {
+        "url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+        "excerpt": "01 Dec 2026; Today we’re releasing TabPFN-4"
+      },
+      {
+        "url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+        "excerpt": "The open-weight release of TabPFN-4 will follow in 2027"
+      }
+    ]
+  },
+  {
+    "row": [
+      "subq-savant",
+      "SubQ Savant",
+      "Subquadratic",
+      "2026-12-02",
+      0
+    ],
+    "announcement": "https://subquadratic.ai/introducing-subq-savant",
+    "evidence": "Named reasoning model; newly trained sparse-attention architecture; hosted API model.",
+    "evidence_excerpts": [
+      {
+        "url": "https://subquadratic.ai/introducing-subq-savant",
+        "excerpt": "December 2, 2026; Today, we're introducing SubQ Savant"
+      },
+      {
+        "url": "https://subquadratic.ai/introducing-subq-savant",
+        "excerpt": "SubQ Savant is available now through our self-serve, pay-as-you-go API."
+      }
+    ]
   }
 ]
