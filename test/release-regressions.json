@@ -1857,5 +1857,393 @@
         "excerpt": "SubQ Savant is available now through our self-serve, pay-as-you-go API."
       }
     ]
+  },
+  {
+    "row": [
+      "qwen4-35b-a3b",
+      "Qwen4-35B-A3B",
+      "Alibaba",
+      "2026-12-04",
+      1
+    ],
+    "announcement": "https://github.com/QwenLM/Qwen4",
+    "evidence": "Official dated News announces the open model. Official video upload 2026-12-03T18:13:02-08:00 is December4 UTC, not an earlier UTC announcement. Public safetensors verified; QwenLM official org links qwen.ai and Qwen weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://raw.githubusercontent.com/QwenLM/Qwen4/main/README.md",
+        "excerpt": "2026-12-04: Qwen4-35B-A3B is now available",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/d795053705c8fac7.txt"
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md",
+        "excerpt": "license: apache-2.0",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/17af3345a4a4d202.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "minimax-m4",
+      "MiniMax M4",
+      "MiniMax",
+      "2026-12-03",
+      0
+    ],
+    "announcement": "https://platform.minimax.io/docs/release-notes/models",
+    "evidence": "Dated official release notes announce December3. Blog metadata says December4 (even future time); not substituted for earlier dated announcement. Technical repository explicitly says weights forthcoming; API available, flag remains closed.",
+    "evidence_excerpts": [
+      {
+        "url": "https://platform.minimax.io/docs/release-notes/models",
+        "excerpt": "Dec. 3, 2026; MiniMax M4",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/8b5fdfb31ca9a38f.txt"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/README.md",
+        "excerpt": "We will release the weights soon.",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/d45baaa4530d2daf.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "mai-transcribe-2-5",
+      "MAI Transcribe 2.5",
+      "Microsoft AI",
+      "2026-12-03",
+      0
+    ],
+    "announcement": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "evidence": "Official December3 announcement introduces hosted speech model. December1 model-card last-updated date is not a public announcement.",
+    "evidence_excerpts": [
+      {
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "excerpt": "Dec 3, 2026; Today we’re releasing MAI Transcribe 2.5.",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/6f962f2646f30c06.curl.txt"
+      },
+      {
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "excerpt": "available now through Microsoft Foundry",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/6f962f2646f30c06.curl.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmo-3-4b",
+      "Molmo 3 4B",
+      "Ai2",
+      "2026-12-03",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmo3",
+    "evidence": "Official December3 family announcement releases both sizes with weights, data and code; article links publisher model collection.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmo3",
+        "excerpt": "December 3, 2026",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/8b62c4072c6d615b.txt"
+      },
+      {
+        "url": "https://allenai.org/blog/molmo3",
+        "excerpt": "We're releasing Molmo 3 4B and 8B along with the data used to train them",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/8b62c4072c6d615b.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmo-3-8b",
+      "Molmo 3 8B",
+      "Ai2",
+      "2026-12-03",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmo3",
+    "evidence": "Official December3 family announcement releases both sizes with weights, data and code; article links publisher model collection.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmo3",
+        "excerpt": "December 3, 2026",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/8b62c4072c6d615b.txt"
+      },
+      {
+        "url": "https://allenai.org/blog/molmo3",
+        "excerpt": "We're releasing Molmo 3 4B and 8B along with the data used to train them",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/8b62c4072c6d615b.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "haru-122b-a10b-preview",
+      "Haru-122B-A10B-Preview",
+      "higurashi",
+      "2026-12-03",
+      1
+    ],
+    "announcement": "https://github.com/higurashi-ai/Haru",
+    "evidence": "Named substantial continual-pretraining and fine-tuning preview. Official README dated December3 predates December4 social coverage. Company haru122b page links repository and weights; public Apache2 checkpoint verified.",
+    "evidence_excerpts": [
+      {
+        "url": "https://github.com/higurashi-ai/Haru",
+        "excerpt": "2026-12-03: Haru-122B-A10B-Preview is out!",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/90320addd9da35f1.txt"
+      },
+      {
+        "url": "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview/raw/main/README.md",
+        "excerpt": "license: apache-2.0",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/43c7e54f340cc8e6.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "minicpm5-15b-a2-5b",
+      "MiniCPM5-15B-A2.5B",
+      "OpenBMB",
+      "2026-12-03",
+      1
+    ],
+    "announcement": "https://github.com/OpenBMB/MiniCPM",
+    "evidence": "Official December3 release news and Current release table identify final RL/OPD, Base, Midtrain and SFT checkpoints. November20 upload claims are not a verified public announcement; no creation timestamps used. Quantized/MLX variants excluded.",
+    "evidence_excerpts": [
+      {
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+        "excerpt": "[2026.12.03]",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/4a993e9774398703.txt"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+        "excerpt": "Current release: MiniCPM5-15B-A2.5B",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/4a993e9774398703.txt"
+      },
+      {
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/raw/main/README.md",
+        "excerpt": "license: apache-2.0",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/742502232d8938f1.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "minicpm5-15b-a2-5b-base",
+      "MiniCPM5-15B-A2.5B-Base",
+      "OpenBMB",
+      "2026-12-03",
+      1
+    ],
+    "announcement": "https://github.com/OpenBMB/MiniCPM",
+    "evidence": "Official December3 release news and Current release table identify final RL/OPD, Base, Midtrain and SFT checkpoints. November20 upload claims are not a verified public announcement; no creation timestamps used. Quantized/MLX variants excluded.",
+    "evidence_excerpts": [
+      {
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+        "excerpt": "[2026.12.03]",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/4a993e9774398703.txt"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+        "excerpt": "Current release: MiniCPM5-15B-A2.5B",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/4a993e9774398703.txt"
+      },
+      {
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/raw/main/README.md",
+        "excerpt": "license: apache-2.0",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/742502232d8938f1.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "minicpm5-15b-a2-5b-midtrain",
+      "MiniCPM5-15B-A2.5B-Midtrain",
+      "OpenBMB",
+      "2026-12-03",
+      1
+    ],
+    "announcement": "https://github.com/OpenBMB/MiniCPM",
+    "evidence": "Official December3 release news and Current release table identify final RL/OPD, Base, Midtrain and SFT checkpoints. November20 upload claims are not a verified public announcement; no creation timestamps used. Quantized/MLX variants excluded.",
+    "evidence_excerpts": [
+      {
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+        "excerpt": "[2026.12.03]",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/4a993e9774398703.txt"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+        "excerpt": "Current release: MiniCPM5-15B-A2.5B",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/4a993e9774398703.txt"
+      },
+      {
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/raw/main/README.md",
+        "excerpt": "license: apache-2.0",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/742502232d8938f1.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "minicpm5-15b-a2-5b-sft",
+      "MiniCPM5-15B-A2.5B-SFT",
+      "OpenBMB",
+      "2026-12-03",
+      1
+    ],
+    "announcement": "https://github.com/OpenBMB/MiniCPM",
+    "evidence": "Official December3 release news and Current release table identify final RL/OPD, Base, Midtrain and SFT checkpoints. November20 upload claims are not a verified public announcement; no creation timestamps used. Quantized/MLX variants excluded.",
+    "evidence_excerpts": [
+      {
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+        "excerpt": "[2026.12.03]",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/4a993e9774398703.txt"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+        "excerpt": "Current release: MiniCPM5-15B-A2.5B",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/4a993e9774398703.txt"
+      },
+      {
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/raw/main/README.md",
+        "excerpt": "license: apache-2.0",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/742502232d8938f1.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "flux-3-1-image",
+      "FLUX 3.1 Image",
+      "Black Forest Labs",
+      "2026-12-03",
+      0
+    ],
+    "announcement": "https://bfl.ai/blog/flux-3-1",
+    "evidence": "Dated original announces new hosted image model. Fast and quality are modes, not independently named trained releases; commercial weights licensing is not public weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "excerpt": "December 3, 2026; Introducing FLUX 3.1 Image",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/797f46c0549979bc.txt"
+      },
+      {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "excerpt": "available today in Image Studio and through the BFL API",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/797f46c0549979bc.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "mistral-crash-dynamics",
+      "Mistral Crash Dynamics (Crashtral)",
+      "Mistral",
+      "2026-12-03",
+      0
+    ],
+    "announcement": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "evidence": "Named physics foundation model early preview. Official news listing dates announcement December3; article says weights January2027, so currently closed. Broad named-model scope includes research prediction models.",
+    "evidence_excerpts": [
+      {
+        "url": "https://mistral.ai/news/",
+        "excerpt": "Introducing Mistral Crash Dynamics.; December 3, 2026",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/d8b7c1c3683053f7.txt"
+      },
+      {
+        "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "excerpt": "Weights will be released in January 2027.",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/5594ecef1d45da41.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "lumen-parse-flash",
+      "Lumen Parse Flash",
+      "Datalab",
+      "2026-12-03",
+      0
+    ],
+    "announcement": "https://www.datalab.to/blog/introducing-lumen-parse-flash",
+    "evidence": "Original dated announcement identifies trained-from-scratch OCR model behind unchanged mode=fast. Hosted and selected on-prem customers; public weights not released.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.datalab.to/blog/introducing-lumen-parse-flash",
+        "excerpt": "December 3, 2026",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/b5c591c40d7700b1.txt"
+      },
+      {
+        "url": "https://www.datalab.to/blog/introducing-lumen-parse-flash",
+        "excerpt": "Lumen Parse Flash is our newest OCR model, trained from scratch.",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/b5c591c40d7700b1.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "arcus",
+      "Arcus",
+      "Decagon",
+      "2026-12-03",
+      0
+    ],
+    "announcement": "https://decagon.ai/blog/arcus-and-adherence-bench",
+    "evidence": "Original dated announcement identifies new trained orchestration model. Technical companion details substantial RL, so this is a model posttrain, not merely an agent service. Hosted proprietary model.",
+    "evidence_excerpts": [
+      {
+        "url": "https://decagon.ai/blog/arcus-and-adherence-bench",
+        "excerpt": "December 3, 2026",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/056eabaf150568b3.txt"
+      },
+      {
+        "url": "https://decagon.ai/blog/arcus-and-adherence-bench",
+        "excerpt": "Today, we're introducing Arcus, a new orchestration model",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/056eabaf150568b3.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "nandibert-150m",
+      "NandiBERT-150M",
+      "FrontiersMind",
+      "2026-11-24",
+      1
+    ],
+    "announcement": "https://huggingface.co/blog/FrontiersMind/introducing-nandibert",
+    "evidence": "New provider. Dated publisher HF blog announces two open encoders; official frontiersmind.ai blog links matching HF organization and weights, establishing ownership. Earlier repository creation is not announcement evidence.",
+    "evidence_excerpts": [
+      {
+        "url": "https://huggingface.co/blog/FrontiersMind/introducing-nandibert",
+        "excerpt": "Published November 24, 2026",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/9a0c83d52a581fd1.curl.txt"
+      },
+      {
+        "url": "https://www.frontiersmind.ai/blog/nandibert/",
+        "excerpt": "We are releasing two sizes with open weights under Apache 2.0.",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/8ba878f3f43332c1.txt"
+      }
+    ]
+  },
+  {
+    "row": [
+      "nandibert-450m",
+      "NandiBERT-450M",
+      "FrontiersMind",
+      "2026-11-24",
+      1
+    ],
+    "announcement": "https://huggingface.co/blog/FrontiersMind/introducing-nandibert",
+    "evidence": "New provider. Dated publisher HF blog announces two open encoders; official frontiersmind.ai blog links matching HF organization and weights, establishing ownership. Earlier repository creation is not announcement evidence.",
+    "evidence_excerpts": [
+      {
+        "url": "https://huggingface.co/blog/FrontiersMind/introducing-nandibert",
+        "excerpt": "Published November 24, 2026",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/9a0c83d52a581fd1.curl.txt"
+      },
+      {
+        "url": "https://www.frontiersmind.ai/blog/nandibert/",
+        "excerpt": "We are releasing two sizes with open weights under Apache 2.0.",
+        "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/8ba878f3f43332c1.txt"
+      }
+    ]
   }
 ]
