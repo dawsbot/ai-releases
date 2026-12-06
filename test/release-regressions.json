@@ -2245,5 +2245,82 @@
         "evidence_file": "/Users/dawsonbotsford/.hermes/automation/ai-releases-audits/2026-12-04-evidence/8ba878f3f43332c1.txt"
       }
     ]
+  },
+  {
+    "row": [
+      "chronos-3-tiny",
+      "Chronos-3 (Tiny)",
+      "Amazon",
+      "2026-12-04",
+      1
+    ],
+    "announcement": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "evidence": "Amazon Science explicitly announces all five sizes December 4. The December 6 repository release/availability entry is later, not first announcement. Publisher blog links the Amazon model collection/repository; live API confirms public weights."
+  },
+  {
+    "row": [
+      "chronos-3-mini",
+      "Chronos-3 (Mini)",
+      "Amazon",
+      "2026-12-04",
+      1
+    ],
+    "announcement": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "evidence": "Amazon Science explicitly announces all five sizes December 4. The December 6 repository release/availability entry is later, not first announcement. Publisher blog links the Amazon model collection/repository; live API confirms public weights."
+  },
+  {
+    "row": [
+      "chronos-3-small",
+      "Chronos-3 (Small)",
+      "Amazon",
+      "2026-12-04",
+      1
+    ],
+    "announcement": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "evidence": "Amazon Science explicitly announces all five sizes December 4. The December 6 repository release/availability entry is later, not first announcement. Publisher blog links the Amazon model collection/repository; live API confirms public weights."
+  },
+  {
+    "row": [
+      "chronos-3-base",
+      "Chronos-3 (Base)",
+      "Amazon",
+      "2026-12-04",
+      1
+    ],
+    "announcement": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "evidence": "Amazon Science explicitly announces all five sizes December 4. The December 6 repository release/availability entry is later, not first announcement. Publisher blog links the Amazon model collection/repository; live API confirms public weights."
+  },
+  {
+    "row": [
+      "chronos-3-large",
+      "Chronos-3 (Large)",
+      "Amazon",
+      "2026-12-04",
+      1
+    ],
+    "announcement": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "evidence": "Amazon Science explicitly announces all five sizes December 4. The December 6 repository release/availability entry is later, not first announcement. Publisher blog links the Amazon model collection/repository; live API confirms public weights."
+  },
+  {
+    "row": [
+      "paddleocr-vl-1-8",
+      "PaddleOCR-VL-1.8",
+      "Baidu",
+      "2026-12-03",
+      1
+    ],
+    "announcement": "https://cloud.baidu.com/support/news?action=detail&id=3293",
+    "evidence": "Baidu December 3 announcement names the updated recognizer and new layout model, with direct official repository links verifying ownership. Official docs/release notes corroborate December 3; December 4 HF article is later coverage. arXiv December 2 is labeled submission, not a public announcement timestamp."
+  },
+  {
+    "row": [
+      "pp-doclayoutv4",
+      "PP-DocLayoutV4",
+      "Baidu",
+      "2026-12-03",
+      1
+    ],
+    "announcement": "https://cloud.baidu.com/support/news?action=detail&id=3293",
+    "evidence": "Baidu December 3 announcement names the updated recognizer and new layout model, with direct official repository links verifying ownership. Official docs/release notes corroborate December 3; December 4 HF article is later coverage. arXiv December 2 is labeled submission, not a public announcement timestamp."
   }
 ]
