@@ -20,6 +20,12 @@ const bySlug = new Map(MODELS.map((m) => [m[0], m]));
 // --- Regression: releases the Sep 2026 updater wrongly skipped ---------------
 // Each was verified against the provider's own page (first-party, exact date).
 const REQUIRED_ENTRIES = [
+  // Missed releases verified and backfilled on 2026-12-08.
+  {"slug": "subq-snap-1-2", "co": "Subquadratic", "date": "2026-11-11", "open": 0, "ann": "https://subq.ai/subq-snap-1-2"},
+  {"slug": "cosmos3-super-text2image-4step", "co": "NVIDIA", "date": "2026-07-20", "open": 1, "ann": "https://huggingface.co/nvidia/Cosmos3-Super-Text2Image-4Step"},
+  {"slug": "cosmos3-super-image2video-4step", "co": "NVIDIA", "date": "2026-07-20", "open": 1, "ann": "https://huggingface.co/nvidia/Cosmos3-Super-Image2Video-4Step"},
+  {"slug": "cohere-transcribe-arabic", "co": "Cohere", "date": "2026-07-07", "open": 1, "ann": "https://docs.cohere.com/v2/changelog"},
+
   {slug: "rerank-5", co: "Cohere", date: "2026-10-21", open: 0, ann: "https://cohere.com/blog/rerank-5"},
   // Verified catch-up and first-announcement date repairs, 2026-10-23.
   // open flipped 0->1 on 2026-11-05: moonshotai/Kimi-K3.1-Pro public on Hugging Face
