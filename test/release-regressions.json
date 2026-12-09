@@ -2322,5 +2322,9 @@
     ],
     "announcement": "https://cloud.baidu.com/support/news?action=detail&id=3293",
     "evidence": "Baidu December 3 announcement names the updated recognizer and new layout model, with direct official repository links verifying ownership. Official docs/release notes corroborate December 3; December 4 HF article is later coverage. arXiv December 2 is labeled submission, not a public announcement timestamp."
-  }
+  },
+  {"row":["muse-ember-1-1","Muse Ember 1.1","Meta","2026-12-07",0],"announcement":"https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1","historical_backfill":false},
+  {"row":["bielik-11b-v3-2","Bielik 11B v3.2","SpeakLeash","2026-11-24",1],"announcement":"https://www.bielik.ai/en/blog/bielik-11b-v32-reliable-tool-use-adjustable-reasoning-and-a-built-in-decision-model","historical_backfill":true},
+  {"row":["hemmingway-1-5","Hemmingway-1.5","Hemmingway","2026-10-25",1],"announcement":"https://hemmingway.io/blog/hemmingway-1-5/","historical_backfill":true},
+  {"row":["vernier","Vernier","Ai2","2026-12-07",1],"announcement":"https://allenai.org/blog/weather-downscaling","historical_backfill":false}
 ]
