@@ -2326,5 +2326,192 @@
   {"row":["muse-ember-1-1","Muse Ember 1.1","Meta","2026-12-07",0],"announcement":"https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1","historical_backfill":false},
   {"row":["bielik-11b-v3-2","Bielik 11B v3.2","SpeakLeash","2026-11-24",1],"announcement":"https://www.bielik.ai/en/blog/bielik-11b-v32-reliable-tool-use-adjustable-reasoning-and-a-built-in-decision-model","historical_backfill":true},
   {"row":["hemmingway-1-5","Hemmingway-1.5","Hemmingway","2026-10-25",1],"announcement":"https://hemmingway.io/blog/hemmingway-1-5/","historical_backfill":true},
-  {"row":["vernier","Vernier","Ai2","2026-12-07",1],"announcement":"https://allenai.org/blog/weather-downscaling","historical_backfill":false}
+  {"row":["vernier","Vernier","Ai2","2026-12-07",1],"announcement":"https://allenai.org/blog/weather-downscaling","historical_backfill":false},
+  {
+    "row": [
+      "theta-200m",
+      "Theta-200M",
+      "Weight Space Labs",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://weightspacelabs.ai/theta/",
+    "evidence": "Verified 2026-12-10: Release · December 8, 2026; Along with Theta-3B, we also release two smaller models, Theta-200M and Theta-1B; license: mit Ownership: Publisher blog links GitHub and HF collection; repository links each model card, which links back."
+  },
+  {
+    "row": [
+      "theta-1b",
+      "Theta-1B",
+      "Weight Space Labs",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://weightspacelabs.ai/theta/",
+    "evidence": "Verified 2026-12-10: Release · December 8, 2026; Along with Theta-3B, we also release two smaller models, Theta-200M and Theta-1B; license: mit Ownership: Publisher blog links GitHub and HF collection; repository links each model card, which links back."
+  },
+  {
+    "row": [
+      "theta-3b",
+      "Theta-3B",
+      "Weight Space Labs",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://weightspacelabs.ai/theta/",
+    "evidence": "Verified 2026-12-10: Release · December 8, 2026; Along with Theta-3B, we also release two smaller models, Theta-200M and Theta-1B; license: mit Ownership: Publisher blog links GitHub and HF collection; repository links each model card, which links back."
+  },
+  {
+    "row": [
+      "nanbeige4-3-3b",
+      "Nanbeige4.3-3B",
+      "Nanbeige LLM Lab",
+      "2026-12-09",
+      1
+    ],
+    "announcement": "https://x.com/nanbeige/status/2130603795818389678",
+    "evidence": "Verified 2026-12-10: We're releasing Nanbeige4.3-3B!; 10:01 AM · Dec 9, 2026; license: apache-2.0; https://x.com/nanbeige Ownership: Model card links official X account; account identifies BOSS Zhipin lab and links same model."
+  },
+  {
+    "row": [
+      "flux-3-1-video",
+      "FLUX 3.1 Video",
+      "Black Forest Labs",
+      "2026-12-09",
+      0
+    ],
+    "announcement": "https://bfl.ai/blog/flux-3-1-video",
+    "evidence": "Verified 2026-12-10: Introducing FLUX 3.1 Video; December 9, 2026; FLUX 3.1 Video is available through the BFL API at launch Ownership: Publisher-owned domain."
+  },
+  {
+    "row": [
+      "midjourney-v9",
+      "Midjourney V9",
+      "Midjourney",
+      "2026-12-09",
+      0
+    ],
+    "announcement": "https://x.com/midjourney/status/2130759354194518145",
+    "evidence": "Verified 2026-12-10: 8:19 PM · Dec 9, 2026; Today we’re releasing our V9 image models. Ownership: Official Midjourney help center corroborates release; hosted service, no public weights announced."
+  },
+  {
+    "row": [
+      "ampersand-tutor-v0-2",
+      "&Tutor v0.2",
+      "humans&",
+      "2026-12-09",
+      0
+    ],
+    "announcement": "https://tutor.humansand.ai/",
+    "evidence": "Verified 2026-12-10: &Tutor v0.2; Updated with a new checkpoint on December 9, 2026. Ownership: humans& official project domain; hosted Aside model. The dated update expressly identifies a new checkpoint; original v0.1 date retained."
+  },
+  {
+    "row": [
+      "wemm-embedding-omni-0-9b",
+      "WeMM-Embedding-Omni-0.9B",
+      "Tencent",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://github.com/Tencent/WeMM-Embedding",
+    "evidence": "Verified 2026-12-10: 2026-12-08; WeMM-Embedding-Omni\n(0.9B, 3B, 5B, 9B, and 35B-A3B); license: apache-2.0 Ownership: Tencent GitHub organization is verified for opensource.tencent.com; repository links Tencent HF checkpoints. Date from explicit News release entry, not arXiv date."
+  },
+  {
+    "row": [
+      "wemm-embedding-omni-3b",
+      "WeMM-Embedding-Omni-3B",
+      "Tencent",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://github.com/Tencent/WeMM-Embedding",
+    "evidence": "Verified 2026-12-10: 2026-12-08; WeMM-Embedding-Omni\n(0.9B, 3B, 5B, 9B, and 35B-A3B); license: apache-2.0 Ownership: Tencent GitHub organization is verified for opensource.tencent.com; repository links Tencent HF checkpoints. Date from explicit News release entry, not arXiv date."
+  },
+  {
+    "row": [
+      "wemm-embedding-omni-5b",
+      "WeMM-Embedding-Omni-5B",
+      "Tencent",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://github.com/Tencent/WeMM-Embedding",
+    "evidence": "Verified 2026-12-10: 2026-12-08; WeMM-Embedding-Omni\n(0.9B, 3B, 5B, 9B, and 35B-A3B); license: apache-2.0 Ownership: Tencent GitHub organization is verified for opensource.tencent.com; repository links Tencent HF checkpoints. Date from explicit News release entry, not arXiv date."
+  },
+  {
+    "row": [
+      "wemm-embedding-omni-9b",
+      "WeMM-Embedding-Omni-9B",
+      "Tencent",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://github.com/Tencent/WeMM-Embedding",
+    "evidence": "Verified 2026-12-10: 2026-12-08; WeMM-Embedding-Omni\n(0.9B, 3B, 5B, 9B, and 35B-A3B); license: apache-2.0 Ownership: Tencent GitHub organization is verified for opensource.tencent.com; repository links Tencent HF checkpoints. Date from explicit News release entry, not arXiv date."
+  },
+  {
+    "row": [
+      "wemm-embedding-omni-35b-a3b",
+      "WeMM-Embedding-Omni-35B-A3B",
+      "Tencent",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://github.com/Tencent/WeMM-Embedding",
+    "evidence": "Verified 2026-12-10: 2026-12-08; WeMM-Embedding-Omni\n(0.9B, 3B, 5B, 9B, and 35B-A3B); license: apache-2.0 Ownership: Tencent GitHub organization is verified for opensource.tencent.com; repository links Tencent HF checkpoints. Date from explicit News release entry, not arXiv date."
+  },
+  {
+    "row": [
+      "universal-brain-xtiny",
+      "Universal Brain Model (Xtiny)",
+      "Meta",
+      "2026-12-09",
+      1
+    ],
+    "announcement": "https://github.com/facebookresearch/universal-brain",
+    "evidence": "Verified 2026-12-10: We're very happy to release Universal Brain Model; 11:10 AM · Dec 9, 2026; universal-brain-xtiny; license: cc-by-nc-4.0 Ownership: Meta FAIR repository links official atmeta demo and facebook HF models; announcement author is model-paper author and FAIR director, with links to those exact official artifacts."
+  },
+  {
+    "row": [
+      "universal-brain-tiny",
+      "Universal Brain Model (Tiny)",
+      "Meta",
+      "2026-12-09",
+      1
+    ],
+    "announcement": "https://github.com/facebookresearch/universal-brain",
+    "evidence": "Verified 2026-12-10: We're very happy to release Universal Brain Model; 11:10 AM · Dec 9, 2026; universal-brain-tiny; license: cc-by-nc-4.0 Ownership: Meta FAIR repository links official atmeta demo and facebook HF models; announcement author is model-paper author and FAIR director, with links to those exact official artifacts."
+  },
+  {
+    "row": [
+      "universal-brain-small",
+      "Universal Brain Model (Small)",
+      "Meta",
+      "2026-12-09",
+      1
+    ],
+    "announcement": "https://github.com/facebookresearch/universal-brain",
+    "evidence": "Verified 2026-12-10: We're very happy to release Universal Brain Model; 11:10 AM · Dec 9, 2026; universal-brain-small; license: cc-by-nc-4.0 Ownership: Meta FAIR repository links official atmeta demo and facebook HF models; announcement author is model-paper author and FAIR director, with links to those exact official artifacts."
+  },
+  {
+    "row": [
+      "universal-brain-base",
+      "Universal Brain Model (Base)",
+      "Meta",
+      "2026-12-09",
+      1
+    ],
+    "announcement": "https://github.com/facebookresearch/universal-brain",
+    "evidence": "Verified 2026-12-10: We're very happy to release Universal Brain Model; 11:10 AM · Dec 9, 2026; universal-brain-base; license: cc-by-nc-4.0 Ownership: Meta FAIR repository links official atmeta demo and facebook HF models; announcement author is model-paper author and FAIR director, with links to those exact official artifacts."
+  },
+  {
+    "row": [
+      "ideogram-4-6",
+      "Ideogram 4.6",
+      "Ideogram",
+      "2026-11-19",
+      0
+    ],
+    "announcement": "https://ideogram.ai/models/4.6/",
+    "evidence": "Verified 2026-12-10: Ideogram 4.6 was released on November 19, 2026 Ownership: Publisher model page explicitly states original release date; hosted API model. Dev checkpoint identity remains separately unverified."
+  }
 ]
