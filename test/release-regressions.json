@@ -2592,5 +2592,171 @@
   {"row":["diffusiongemma-26b-a4b-it-nvfp4-solospec","DiffusionGemma-26B-A4B-it-NVFP4-SoloSpec","NVIDIA","2026-12-12",1],"announcement":"https://huggingface.co/nvidia/DiffusionGemma-26B-A4B-it-NVFP4-SoloSpec","evidence":"2026-12-13 Codex repair: New NVIDIA-trained SoloSpec adapter and LiteTree draft weights. Not merely a quantized base model. Official NVIDIA verified HF org and NVIDIA Research SoloSpec page establish ownership. Evidence: DiffusionGemma-26B-A4B-it-NVFP4-SoloSpec | December 12, 2026 | apache-2.0"},
   {"row": ["eta0-preview-27b", "ETA0-preview-27B", "OpenMOSS", "2026-11-30", 1], "announcement": "https://github.com/OpenMOSS/OpenETA", "evidence": "First-party dated release log verified December 14, 2026: 2026-11-30 — ETA0-27B & ETA0 System; We open-source ETA0-27B and its companion DFlash2 speculative decoding draft weights; ETA0-preview-27B"},
   {"row": ["eta0-preview-27b-dflash2", "ETA0-preview-27B-DFlash2", "OpenMOSS", "2026-11-30", 1], "announcement": "https://github.com/OpenMOSS/OpenETA", "evidence": "First-party dated release log verified December 14, 2026: 2026-11-30; companion DFlash2 speculative decoding draft weights; ETA0-preview-27B-DFlash2"},
-  {"row": ["gelab-zero-4b-preview-sico-evolution", "GELab-Zero-4B-preview-Sico-Evolution", "Microsoft AI", "2026-07-08", 1], "announcement": "https://github.com/microsoft/Sico", "evidence": "First-party dated release log verified December 14, 2026: 20260708; Released; GELab-Zero-4B-preview-Sico-Evolution; an open-source GUI foundation model on HuggingFace."}
+  {"row": ["gelab-zero-4b-preview-sico-evolution", "GELab-Zero-4B-preview-Sico-Evolution", "Microsoft AI", "2026-07-08", 1], "announcement": "https://github.com/microsoft/Sico", "evidence": "First-party dated release log verified December 14, 2026: 20260708; Released; GELab-Zero-4B-preview-Sico-Evolution; an open-source GUI foundation model on HuggingFace."},
+  {
+    "row": [
+      "deepseek-v4-1-flash-1214",
+      "DeepSeek-V4.1-Flash-1214",
+      "DeepSeek",
+      "2026-12-14",
+      1
+    ],
+    "announcement": "https://api-docs.deepseek.com/news/news261214/",
+    "evidence": "December 14 API changelog announces a jointly trained update under the unchanged deepseek-flash alias. Announcement links publisher MIT weights."
+  },
+  {
+    "row": [
+      "sensenova-6-9-flash",
+      "SenseNova 6.9 Flash",
+      "SenseTime",
+      "2026-12-14",
+      0
+    ],
+    "announcement": "https://x.com/SenseTime_AI/status/2132476772667343016",
+    "evidence": "December 14 official social introduces the named API model; SenseTime homepage links this account. Hosted model; no weights announced."
+  },
+  {
+    "row": [
+      "kling-4-5-preview",
+      "Kling 4.5 Preview",
+      "Kling AI",
+      "2026-12-14",
+      0
+    ],
+    "announcement": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+    "evidence": "Dated December 14 publisher announcement introduces subscriber preview and selected API access; no weights. Earlier secondary invite reports lack first-party announcement proof."
+  },
+  {
+    "row": [
+      "suno-v6-1",
+      "Suno v6.1",
+      "Suno",
+      "2026-12-14",
+      0
+    ],
+    "announcement": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+    "evidence": "Team Suno December 14 announces two separately named hosted model upgrades rolling out today; no public weights."
+  },
+  {
+    "row": [
+      "suno-v6-1-wild",
+      "Suno v6.1-wild",
+      "Suno",
+      "2026-12-14",
+      0
+    ],
+    "announcement": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+    "evidence": "Team Suno December 14 announces two separately named hosted model upgrades rolling out today; no public weights."
+  },
+  {
+    "row": [
+      "realtime1-mini-thinker",
+      "Realtime1-Mini-Thinker",
+      "Fish Audio",
+      "2026-12-14",
+      1
+    ],
+    "announcement": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+    "evidence": "December 14 open-source release names the reasoning and acoustic turn detection checkpoints. Publisher links fishaudio GitHub and HF collection; downloadable safetensors under Fish Audio Community License."
+  },
+  {
+    "row": [
+      "realtime1-mini-atd",
+      "Realtime1-Mini-ATD",
+      "Fish Audio",
+      "2026-12-14",
+      1
+    ],
+    "announcement": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+    "evidence": "December 14 open-source release names the reasoning and acoustic turn detection checkpoints. Publisher links fishaudio GitHub and HF collection; downloadable safetensors under Fish Audio Community License."
+  },
+  {
+    "row": [
+      "seed3d-3-0",
+      "Seed3D 3.0",
+      "ByteDance",
+      "2026-12-14",
+      0
+    ],
+    "announcement": "https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
+    "evidence": "Publisher article dated 2026年12月14日 announces Seed3D 3.0; hosted in Jimeng, no weights announced."
+  },
+  {
+    "row": [
+      "kreflux-reward-9b",
+      "Kreflux-Reward-9B",
+      "Kreflux",
+      "2026-12-14",
+      1
+    ],
+    "announcement": "https://kreflux.com/news/kreflux-reward-9b",
+    "evidence": "Publisher news dated December 14 introduces trained Qwen3.5-derived reward model and Apache 2.0 weights; homepage/article link Kreflux-AI HF ownership."
+  },
+  {
+    "row": [
+      "basil-1b",
+      "Basil-1B",
+      "Rhine AI Lab",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://x.com/andreamiele_/status/2130332762586419660",
+    "evidence": "Author December 8 introduction and thread announce open checkpoints including temporal self-distillation. Project credits and links author account and Rhine-AI weights. Distinct TSD checkpoint is explicitly further trained, not quantization."
+  },
+  {
+    "row": [
+      "basil-1b-tsd",
+      "Basil-1B-TSD",
+      "Rhine AI Lab",
+      "2026-12-08",
+      1
+    ],
+    "announcement": "https://x.com/andreamiele_/status/2130332762586419660",
+    "evidence": "Author December 8 introduction and thread announce open checkpoints including temporal self-distillation. Project credits and links author account and Rhine-AI weights. Distinct TSD checkpoint is explicitly further trained, not quantization."
+  },
+  {
+    "row": [
+      "forge-cyber-1",
+      "Forge-cyber-1",
+      "Fireworks AI",
+      "2026-12-10",
+      0
+    ],
+    "announcement": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
+    "evidence": "DEC 10, 2026 announcement names reinforcement-learning post-train of DeepSeek V4.1 Flash. Publicly announced research/private preview qualifies; weights explicitly withheld."
+  },
+  {
+    "row": [
+      "weride-genesis-2-0",
+      "WeRide GENESIS 2.0",
+      "WeRide",
+      "2026-12-09",
+      0
+    ],
+    "announcement": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-genesis-20-advancing-world-models-reconstructing",
+    "evidence": "December 9 publisher investor release says today unveiled proprietary world model GENESIS 2.0; generative world/decision model, no weights."
+  },
+  {
+    "row": [
+      "gen-1-6",
+      "GEN-1.6",
+      "Generalist",
+      "2026-12-08",
+      0
+    ],
+    "announcement": "https://generalistai.com/blog/gen-1.6",
+    "evidence": "Generalist Team December 8 research announcement identifies GEN-1.6, resulting from improved pretraining; proprietary physical-action model, no weights."
+  },
+  {
+    "row": [
+      "dexter-1-0-8b",
+      "Dexter-1 0.8B",
+      "Steelman Labs",
+      "2026-12-10",
+      1
+    ],
+    "announcement": "https://steelmanlabs.com/blog/dexter-1-08b",
+    "evidence": "Publisher blog links SteelmanLabs HF; linked model card explicitly Released: 2026-12-10, Apache 2.0. Modified Holo weights trained on 1.5B tokens for direct actions."
+  }
+
 ]
