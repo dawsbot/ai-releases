@@ -1387,14 +1387,18 @@
       "Nemotron 3.5 Decision",
       "NVIDIA",
       "2026-12-01",
-      0
+      1
     ],
     "announcement": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-    "evidence": "Named public model announcement in scope although weights are future: Super early 2027, Ultra/Lightning follow; Decision later December. Flag 0 means no downloadable weights verified today, not a claim of permanent proprietary licensing.",
+    "evidence": "Original December 1 announcement preserved. December 15 publisher availability post links released BF16/NVFP4 weights under OpenMDW 1.1; flag updated to open.",
     "evidence_excerpts": [
       {
         "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
         "excerpt": "Available later this month, Nemotron 3.5 Decision"
+      },
+      {
+        "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "excerpt": "Get Nemotron 3.5 Decision on Hugging Face (NVFP4, recommended, or BF16)."
       }
     ]
   },
@@ -2757,6 +2761,181 @@
     ],
     "announcement": "https://steelmanlabs.com/blog/dexter-1-08b",
     "evidence": "Publisher blog links SteelmanLabs HF; linked model card explicitly Released: 2026-12-10, Apache 2.0. Modified Holo weights trained on 1.5B tokens for direct actions."
+  },
+  {
+    "row": [
+      "gemini-decision-2",
+      "Gemini Decision 2",
+      "Google",
+      "2026-12-15",
+      0
+    ],
+    "announcement": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "evidence": "Dated first-party introduction and Gemini API changelog name the new multimodal decision model; API access, no weights release."
+  },
+  {
+    "row": [
+      "lyria-4",
+      "Lyria 4",
+      "Google",
+      "2026-12-15",
+      0
+    ],
+    "announcement": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "evidence": "Dated first-party introduction of new music generation/editing model, corroborated by API changelog; hosted access."
+  },
+  {
+    "row": [
+      "vapi-sapien",
+      "Vapi Sapien",
+      "Vapi",
+      "2026-12-15",
+      0
+    ],
+    "announcement": "https://vapi.ai/blog/introducing-vapi-sapien",
+    "evidence": "Publisher explicitly introduces its own language model for voice agents, available starting today through Vapi; no downloadable weights."
+  },
+  {
+    "row": [
+      "happyoyster-1-5",
+      "HappyOyster 1.5",
+      "Alibaba",
+      "2026-12-15",
+      0
+    ],
+    "announcement": "https://x.com/AlibabaGroup/status/2132787333808455908",
+    "evidence": "Alibaba official domain links twitter.com/AlibabaGroup. Dated official post confirms model, quoting project announcement same day; no weights announced."
+  },
+  {
+    "row": [
+      "hy3d-3-6-flash",
+      "Hy3D 3.6 flash",
+      "Tencent",
+      "2026-12-15",
+      0
+    ],
+    "announcement": "https://x.com/TencentHunyuan/status/2132780177939997001",
+    "evidence": "Dated Tencent model-team announcement, corroborated by Tencent Cloud model documentation; distinct fast sibling model, not third-party rehost."
+  },
+  {
+    "row": [
+      "jina-decision-v1",
+      "jina-decision-v1",
+      "Jina AI",
+      "2026-12-15",
+      1
+    ],
+    "announcement": "https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/",
+    "evidence": "Publisher release blog and model page explicitly date release December 15; trained Gemma derivative with CC BY-NC 4.0 downloadable weights. Third-party Dec 14 catalog sighting is not an independently verified announcement."
+  },
+  {
+    "row": [
+      "palmyra-signal",
+      "Palmyra Signal",
+      "WRITER",
+      "2026-12-15",
+      0
+    ],
+    "announcement": "https://writer.com/blog/palmyra-signal/",
+    "evidence": "Dated publisher announcement; explicitly post-trained Nemotron 3.5 Decision derivative with distinct name and improved evaluation, in scope. Customer access, no public checkpoint."
+  },
+  {
+    "row": [
+      "fugu-max-v2",
+      "Fugu Max v2",
+      "Sakana AI",
+      "2026-12-15",
+      0
+    ],
+    "announcement": "https://sakana.ai/sakana-code-release/",
+    "evidence": "Dated publisher introduction, end-to-end trained orchestration model with multi-stage training. Distinct from Sakana Code app. First-party date overrides unproven tracker December 14 date."
+  },
+  {
+    "row": [
+      "phonon-4-5m",
+      "Phonon 4.5M",
+      "Gradium",
+      "2026-12-15",
+      1
+    ],
+    "announcement": "https://gradium.ai/blog/phonon-gets-smaller-dec-2026",
+    "evidence": "Dated publisher announcement of three newly trained smaller open-weight speech models, not quantizations of existing checkpoint. Publisher links the official weight collection."
+  },
+  {
+    "row": [
+      "phonon-6-8m",
+      "Phonon 6.8M",
+      "Gradium",
+      "2026-12-15",
+      1
+    ],
+    "announcement": "https://gradium.ai/blog/phonon-gets-smaller-dec-2026",
+    "evidence": "Dated publisher announcement of three newly trained smaller open-weight speech models, not quantizations of existing checkpoint. Publisher links the official weight collection."
+  },
+  {
+    "row": [
+      "phonon-13m",
+      "Phonon 13M",
+      "Gradium",
+      "2026-12-15",
+      1
+    ],
+    "announcement": "https://gradium.ai/blog/phonon-gets-smaller-dec-2026",
+    "evidence": "Dated publisher announcement of three newly trained smaller open-weight speech models, not quantizations of existing checkpoint. Publisher links the official weight collection."
+  },
+  {
+    "row": [
+      "arrow-2-5",
+      "Arrow 2.5",
+      "QuiverAI",
+      "2026-12-15",
+      0
+    ],
+    "announcement": "https://quiver.ai/blog/introducing-arrow-2-5-and-icons",
+    "evidence": "Dated publisher introduction of named vector generation model; both variants count. Hosted app/API, no public weights."
+  },
+  {
+    "row": [
+      "arrow-2-5-telos",
+      "Arrow 2.5 Telos",
+      "QuiverAI",
+      "2026-12-15",
+      0
+    ],
+    "announcement": "https://quiver.ai/blog/introducing-arrow-2-5-and-icons",
+    "evidence": "Dated publisher introduction of named vector generation model; both variants count. Hosted app/API, no public weights."
+  },
+  {
+    "row": [
+      "indra-tiny",
+      "Indra Tiny",
+      "Datalab",
+      "2026-12-15",
+      1
+    ],
+    "announcement": "https://www.datalab.to/blog/indra-tiny-launch",
+    "evidence": "Named six-component model set; publisher explicitly documents distillation from larger Indra models and subsequent weight adjustment, so not a mere quantized rehost. Open downloadable weights linked by publisher."
+  },
+  {
+    "row": [
+      "pixverse-v7",
+      "PixVerse V7 Preview",
+      "PixVerse",
+      "2026-12-13",
+      0
+    ],
+    "announcement": "https://pixverse.ai/en/blog/pixverse-v7-vs-v6",
+    "evidence": "First-party dated December 13 preview materials and demonstrations precede December 14 teaser and December 15 availability. Preview is in scope; preserve earliest verified public announcement, not catalog launch date."
+  },
+  {
+    "row": [
+      "skyaudio-v1",
+      "SkyAudio-V1",
+      "Skywork AI",
+      "2026-12-09",
+      0
+    ],
+    "announcement": "https://github.com/SkyworkAI/SkyAudio-V1",
+    "evidence": "Publisher repository explicitly dates introduction December 9 in News; foundation model for audio understanding, generation and editing. Skywork organization links skywork.ai; repository links its official API, paper and benchmark dataset, not released model weights."
   }
-
 ]
