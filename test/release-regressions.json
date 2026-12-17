@@ -2937,5 +2937,476 @@
     ],
     "announcement": "https://github.com/SkyworkAI/SkyAudio-V1",
     "evidence": "Publisher repository explicitly dates introduction December 9 in News; foundation model for audio understanding, generation and editing. Skywork organization links skywork.ai; repository links its official API, paper and benchmark dataset, not released model weights."
+  },
+  {
+    "row": [
+      "gemini-titanium",
+      "Gemini Titanium",
+      "Google",
+      "2026-12-16",
+      0
+    ],
+    "announcement": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "evidence": "Named publicly announced restricted-access model; public weights not released.",
+    "evidence_excerpts": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "accessed_at": "2026-12-17T09:02:57.984752+00:00",
+        "excerpt": "Dec 16, 2026"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "accessed_at": "2026-12-17T09:02:57.984752+00:00",
+        "excerpt": "Today, we’re introducing Gemini Titanium"
+      }
+    ]
+  },
+  {
+    "row": [
+      "gemini-live-1",
+      "Gemini Live 1",
+      "Google",
+      "2026-12-16",
+      0
+    ],
+    "announcement": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "evidence": "Named upgraded audio/video model explicitly introduced on dated publisher blog, corroborated by API changelog; hosted access.",
+    "evidence_excerpts": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "accessed_at": "2026-12-17T09:02:57.985159+00:00",
+        "excerpt": "Dec 16, 2026"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "accessed_at": "2026-12-17T09:02:57.985159+00:00",
+        "excerpt": "Gemini Live 1"
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/changelog",
+        "accessed_at": "2026-12-17T09:02:50.537634+00:00",
+        "excerpt": "December 16, 2026"
+      }
+    ]
+  },
+  {
+    "row": [
+      "gemini-live-duplex-1",
+      "Gemini Live Duplex 1",
+      "Google",
+      "2026-12-16",
+      0
+    ],
+    "announcement": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "evidence": "Named upgraded audio/video model explicitly introduced on dated publisher blog, corroborated by API changelog; hosted access.",
+    "evidence_excerpts": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "accessed_at": "2026-12-17T09:02:57.985159+00:00",
+        "excerpt": "Dec 16, 2026"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "accessed_at": "2026-12-17T09:02:57.985159+00:00",
+        "excerpt": "Gemini Live Duplex 1"
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/changelog",
+        "accessed_at": "2026-12-17T09:02:50.537634+00:00",
+        "excerpt": "December 16, 2026"
+      }
+    ]
+  },
+  {
+    "row": [
+      "muse-video-2",
+      "Muse Video 2",
+      "Meta",
+      "2026-12-16",
+      0
+    ],
+    "announcement": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "evidence": "Publisher research blog and newsroom both explicitly date introduction December 16. Earlier secondary December 15 timestamp is not first-party date proof. Hosted API and app models; no released weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+        "accessed_at": "2026-12-17T09:02:57.985254+00:00",
+        "excerpt": "December 16, 2026"
+      },
+      {
+        "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+        "accessed_at": "2026-12-17T09:02:57.985254+00:00",
+        "excerpt": "Muse Video 2"
+      }
+    ]
+  },
+  {
+    "row": [
+      "muse-image-2",
+      "Muse Image 2",
+      "Meta",
+      "2026-12-16",
+      0
+    ],
+    "announcement": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "evidence": "Publisher research blog and newsroom both explicitly date introduction December 16. Earlier secondary December 15 timestamp is not first-party date proof. Hosted API and app models; no released weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+        "accessed_at": "2026-12-17T09:02:57.985254+00:00",
+        "excerpt": "December 16, 2026"
+      },
+      {
+        "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+        "accessed_at": "2026-12-17T09:02:57.985254+00:00",
+        "excerpt": "Muse Image 2"
+      }
+    ]
+  },
+  {
+    "row": [
+      "cohere-parse-5-1",
+      "Parse 5.1",
+      "Cohere",
+      "2026-12-16",
+      0
+    ],
+    "announcement": "https://cohere.com/blog/parse-5-1",
+    "evidence": "Named document model upgrade with new API model ID parse-v5.1, dated launch and changelog. Hosted/private deployment, not public weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://cohere.com/blog/parse-5-1",
+        "accessed_at": "2026-12-17T09:02:57.985387+00:00",
+        "excerpt": "Dec 16, 2026"
+      },
+      {
+        "url": "https://cohere.com/blog/parse-5-1",
+        "accessed_at": "2026-12-17T09:02:57.985387+00:00",
+        "excerpt": "Parse 5.1"
+      },
+      {
+        "url": "https://docs.cohere.com/v2/changelog",
+        "accessed_at": "2026-12-17T09:02:57.985451+00:00",
+        "excerpt": "Announcing Cohere Parse 5.1"
+      },
+      {
+        "url": "https://docs.cohere.com/v2/changelog",
+        "accessed_at": "2026-12-17T09:02:57.985451+00:00",
+        "excerpt": "parse-v5.1"
+      }
+    ]
+  },
+  {
+    "row": [
+      "amphionlive-voicecontrol-9b",
+      "AmphionLive-VoiceControl-9B",
+      "Amphion",
+      "2026-12-16",
+      1
+    ],
+    "announcement": "https://github.com/AmphionTeam/AmphionLive",
+    "evidence": "Dated publisher repository News announces new voice-control checkpoint. Model card documents a new Stage 3 LoRA training run; not a quantization. amphion.dev resolves to publisher organization; repository and HF card cross-link.",
+    "evidence_excerpts": [
+      {
+        "url": "https://github.com/AmphionTeam/AmphionLive",
+        "accessed_at": "2026-12-17T09:02:57.985626+00:00",
+        "excerpt": "2026-12-16"
+      },
+      {
+        "url": "https://github.com/AmphionTeam/AmphionLive",
+        "accessed_at": "2026-12-17T09:02:57.985626+00:00",
+        "excerpt": "AmphionLive-VoiceControl-9B"
+      },
+      {
+        "url": "https://huggingface.co/AmphionLive/AmphionLive-VoiceControl-9B/raw/main/README.md",
+        "accessed_at": "2026-12-17T09:06:52.207106+00:00",
+        "excerpt": "license: apache-2.0"
+      },
+      {
+        "url": "https://huggingface.co/AmphionLive/AmphionLive-VoiceControl-9B/raw/main/README.md",
+        "accessed_at": "2026-12-17T09:06:52.207106+00:00",
+        "excerpt": "We started a new **Stage 3** run"
+      }
+    ]
+  },
+  {
+    "row": [
+      "hydra-1-flash",
+      "Hydra 1 Flash",
+      "Perplexity",
+      "2026-12-16",
+      1
+    ],
+    "announcement": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+    "evidence": "Substantial named RL post-train of GLM-5.3-Flash; publisher dated introduction links owned GitHub and HF weights, verifying ownership. MIT weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+        "accessed_at": "2026-12-17T09:04:15.146342+00:00",
+        "excerpt": "Dec 16, 2026"
+      },
+      {
+        "url": "https://huggingface.co/perplexity-ai/hydra-1-flash/raw/main/README.md",
+        "accessed_at": "2026-12-17T09:06:52.266499+00:00",
+        "excerpt": "# Perplexity Hydra 1 Flash"
+      },
+      {
+        "url": "https://huggingface.co/perplexity-ai/hydra-1-flash/raw/main/README.md",
+        "accessed_at": "2026-12-17T09:06:52.266499+00:00",
+        "excerpt": "license: mit"
+      }
+    ]
+  },
+  {
+    "row": [
+      "raven-1",
+      "raven-1",
+      "LangChain",
+      "2026-12-16",
+      0
+    ],
+    "announcement": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "evidence": "Named trained trajectory/decision model, not LangSmith app update. Dated publisher launch and technical post; hosted access, no released weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+        "accessed_at": "2026-12-17T09:05:06.229009+00:00",
+        "excerpt": "December 16, 2026"
+      },
+      {
+        "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+        "accessed_at": "2026-12-17T09:05:06.229009+00:00",
+        "excerpt": "raven-1"
+      }
+    ]
+  },
+  {
+    "row": [
+      "molmoweb-2-2b",
+      "MolmoWeb 2 2B",
+      "Ai2",
+      "2026-12-16",
+      1
+    ],
+    "announcement": "https://allenai.org/blog/molmoweb2",
+    "evidence": "Publisher explicitly announces the smaller checkpoint in Update 12/16. Original December 2 launch covered only 4B/9B/27B. This is an announcement addition, not generic modification date. Publisher links own HF weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "accessed_at": "2026-12-17T09:05:06.228627+00:00",
+        "excerpt": "Update 12/16: MolmoWeb 2 now comes in 2B"
+      },
+      {
+        "url": "https://allenai.org/blog/molmoweb2",
+        "accessed_at": "2026-12-17T09:05:06.228627+00:00",
+        "excerpt": "We’re releasing the weights for a 2B model"
+      }
+    ]
+  },
+  {
+    "row": [
+      "ocria-1-7-4b",
+      "OCRia-1.7-4B",
+      "LlamaIndex",
+      "2026-12-17",
+      0
+    ],
+    "announcement": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+    "evidence": "Distinct named document parsing tier publicly introduced on dated publisher blog. Served in LlamaParse; no public weights linked.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+        "accessed_at": "2026-12-17T09:05:38.061869+00:00",
+        "excerpt": "Dec 17, 2026"
+      },
+      {
+        "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+        "accessed_at": "2026-12-17T09:05:38.061869+00:00",
+        "excerpt": "OCRia-1.7-4B"
+      }
+    ]
+  },
+  {
+    "row": [
+      "ocria-1-7-2b",
+      "OCRia-1.7-2B",
+      "LlamaIndex",
+      "2026-12-17",
+      0
+    ],
+    "announcement": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+    "evidence": "Distinct named document parsing tier publicly introduced on dated publisher blog. Served in LlamaParse; no public weights linked.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+        "accessed_at": "2026-12-17T09:05:38.061869+00:00",
+        "excerpt": "Dec 17, 2026"
+      },
+      {
+        "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+        "accessed_at": "2026-12-17T09:05:38.061869+00:00",
+        "excerpt": "OCRia-1.7-2B"
+      }
+    ]
+  },
+  {
+    "row": [
+      "guardian-1-decider",
+      "Guardian 1 Decider",
+      "Perplexity",
+      "2026-12-16",
+      0
+    ],
+    "announcement": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+    "evidence": "Named trained cybersecurity decision model with new MoE backbone; dated publisher introduction and hosted API, no public weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+        "accessed_at": "2026-12-17T09:10:45.927565+00:00",
+        "excerpt": "Dec 16, 2026"
+      },
+      {
+        "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+        "accessed_at": "2026-12-17T09:10:45.927565+00:00",
+        "excerpt": "We are releasing Perplexity Guardian 1 Decider"
+      },
+      {
+        "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+        "accessed_at": "2026-12-17T09:10:45.927565+00:00",
+        "excerpt": "we replaced its dense 27B backbone"
+      }
+    ]
+  },
+  {
+    "row": [
+      "smith-v1",
+      "SMITH-v1",
+      "Sber",
+      "2026-11-28",
+      1
+    ],
+    "announcement": "https://github.com/ai-forever/SMITH",
+    "evidence": "Named trained retrieval checkpoint. Publisher repository explicitly dates each release and links separate weights revisions. HF organization cross-links GitHub; Sber AI official digital showcase identifies Smith as its open model. Not a repository creation date.",
+    "evidence_excerpts": [
+      {
+        "url": "https://github.com/ai-forever/SMITH",
+        "accessed_at": "2026-12-17T09:13:05.877055+00:00",
+        "excerpt": "2026-11-28"
+      },
+      {
+        "url": "https://github.com/ai-forever/SMITH",
+        "accessed_at": "2026-12-17T09:13:05.877055+00:00",
+        "excerpt": "SMITH-v1"
+      },
+      {
+        "url": "https://github.com/ai-forever/SMITH",
+        "accessed_at": "2026-12-17T09:13:05.877055+00:00",
+        "excerpt": "model weights"
+      },
+      {
+        "url": "https://huggingface.co/ai-forever/SMITH-v1",
+        "accessed_at": "2026-12-17T09:09:57.432464+00:00",
+        "excerpt": "apache-2.0"
+      }
+    ]
+  },
+  {
+    "row": [
+      "smith-exp",
+      "SMITH-Exp",
+      "Sber",
+      "2026-09-17",
+      1
+    ],
+    "announcement": "https://github.com/ai-forever/SMITH",
+    "evidence": "Named trained retrieval checkpoint. Publisher repository explicitly dates each release and links separate weights revisions. HF organization cross-links GitHub; Sber AI official digital showcase identifies Smith as its open model. Not a repository creation date.",
+    "evidence_excerpts": [
+      {
+        "url": "https://github.com/ai-forever/SMITH",
+        "accessed_at": "2026-12-17T09:13:05.877055+00:00",
+        "excerpt": "2026-09-17"
+      },
+      {
+        "url": "https://github.com/ai-forever/SMITH",
+        "accessed_at": "2026-12-17T09:13:05.877055+00:00",
+        "excerpt": "SMITH-Exp"
+      },
+      {
+        "url": "https://github.com/ai-forever/SMITH",
+        "accessed_at": "2026-12-17T09:13:05.877055+00:00",
+        "excerpt": "model weights"
+      },
+      {
+        "url": "https://huggingface.co/ai-forever/SMITH-v1",
+        "accessed_at": "2026-12-17T09:09:57.432464+00:00",
+        "excerpt": "apache-2.0"
+      }
+    ]
+  },
+  {
+    "row": [
+      "domyn-edge-base",
+      "Domyn Edge Base",
+      "Domyn",
+      "2026-10-20",
+      1
+    ],
+    "announcement": "https://www.domyn.com/blog/domyn-edge-compact-model-open",
+    "evidence": "Separate named Base/SFT checkpoints introduced in first release bundle. Earlier NVIDIA partnership blog preannounced generic forthcoming Domyn Edge, not these separately named checkpoints; retain generic family chronology as unresolved. Publisher blog directly links owned HF cards with explicit October20 release statements; open weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.domyn.com/blog/domyn-edge-compact-model-open",
+        "accessed_at": "2026-12-17T09:13:05.877238+00:00",
+        "excerpt": "October 20, 2026"
+      },
+      {
+        "url": "https://www.domyn.com/blog/domyn-edge-compact-model-open",
+        "accessed_at": "2026-12-17T09:13:05.877238+00:00",
+        "excerpt": "includes not only the weights"
+      },
+      {
+        "url": "https://huggingface.co/domyn/Domyn-Edge-Base",
+        "accessed_at": "2026-12-17T09:09:58.262214+00:00",
+        "excerpt": "Domyn Edge Base"
+      },
+      {
+        "url": "https://huggingface.co/domyn/Domyn-Edge-Base",
+        "accessed_at": "2026-12-17T09:09:58.262214+00:00",
+        "excerpt": "October 20, 2026"
+      }
+    ]
+  },
+  {
+    "row": [
+      "domyn-edge-sft",
+      "Domyn Edge SFT",
+      "Domyn",
+      "2026-10-20",
+      1
+    ],
+    "announcement": "https://www.domyn.com/blog/domyn-edge-compact-model-open",
+    "evidence": "Separate named Base/SFT checkpoints introduced in first release bundle. Earlier NVIDIA partnership blog preannounced generic forthcoming Domyn Edge, not these separately named checkpoints; retain generic family chronology as unresolved. Publisher blog directly links owned HF cards with explicit October20 release statements; open weights.",
+    "evidence_excerpts": [
+      {
+        "url": "https://www.domyn.com/blog/domyn-edge-compact-model-open",
+        "accessed_at": "2026-12-17T09:13:05.877238+00:00",
+        "excerpt": "October 20, 2026"
+      },
+      {
+        "url": "https://www.domyn.com/blog/domyn-edge-compact-model-open",
+        "accessed_at": "2026-12-17T09:13:05.877238+00:00",
+        "excerpt": "includes not only the weights"
+      },
+      {
+        "url": "https://huggingface.co/domyn/Domyn-Edge-SFT/raw/main/README.md",
+        "accessed_at": "2026-12-17T09:13:05.877430+00:00",
+        "excerpt": "Domyn Edge SFT"
+      },
+      {
+        "url": "https://huggingface.co/domyn/Domyn-Edge-SFT/raw/main/README.md",
+        "accessed_at": "2026-12-17T09:13:05.877430+00:00",
+        "excerpt": "October 20, 2026"
+      }
+    ]
   }
 ]
