@@ -3408,5 +3408,412 @@
         "excerpt": "October 20, 2026"
       }
     ]
-  }
+  },
+{
+  "row": [
+    "mistral-5-nano",
+    "Mistral 5 Nano",
+    "Mistral",
+    "2026-12-17",
+    1
+  ],
+  "announcement": "https://mistral.ai/news/mistral-5/",
+  "evidence": "Named multimodal reasoning preview; downloadable open weights. Preview and efficient tiers count.",
+  "evidence_excerpts": [
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "accessed_at": "2026-12-18T09:02:17.574077+00:00",
+      "excerpt": "December 17, 2026"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "accessed_at": "2026-12-18T09:02:17.574077+00:00",
+      "excerpt": "Mistral 5 Nano"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "accessed_at": "2026-12-18T09:02:17.574077+00:00",
+      "excerpt": "Both models are available under the Mistral Ecosystem Open-Weight 5 license"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md",
+      "accessed_at": "2026-12-18T09:04:51.197577+00:00",
+      "excerpt": "Mistral 5 Nano Preview"
+    }
+  ],
+  "ownership_evidence": "mistral.ai publisher announcement; docs.mistral.ai/models/mistral-5-nano links the exact mistralai Hugging Face checkpoint."
+},
+{
+  "row": [
+    "mistral-5-flash",
+    "Mistral 5 Flash",
+    "Mistral",
+    "2026-12-17",
+    1
+  ],
+  "announcement": "https://mistral.ai/news/mistral-5/",
+  "evidence": "Named multimodal reasoning preview; downloadable open weights. Preview and efficient tiers count.",
+  "evidence_excerpts": [
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "accessed_at": "2026-12-18T09:02:17.574077+00:00",
+      "excerpt": "December 17, 2026"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "accessed_at": "2026-12-18T09:02:17.574077+00:00",
+      "excerpt": "Mistral 5 Flash"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "accessed_at": "2026-12-18T09:02:17.574077+00:00",
+      "excerpt": "Both models are available under the Mistral Ecosystem Open-Weight 5 license"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/README.md",
+      "accessed_at": "2026-12-18T09:04:51.197672+00:00",
+      "excerpt": "Mistral 5 Flash Preview"
+    }
+  ],
+  "ownership_evidence": "mistral.ai publisher announcement; docs.mistral.ai/models/mistral-5-flash links the exact mistralai Hugging Face checkpoint."
+},
+{
+  "row": [
+    "inkling-interaction",
+    "Inkling Interaction",
+    "Thinking Machines Lab",
+    "2026-12-17",
+    0
+  ],
+  "announcement": "https://thinkingmachines.ai/news/inkling-interaction/",
+  "evidence": "Named newly trained Inkling 2 family interaction model; distinct from unnamed May research preview. Preview API/playground; no public weights offered for this checkpoint.",
+  "evidence_excerpts": [
+    {
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "accessed_at": "2026-12-18T09:02:17.574700+00:00",
+      "excerpt": "Dec 17, 2026"
+    },
+    {
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "accessed_at": "2026-12-18T09:02:17.574700+00:00",
+      "excerpt": "Inkling Interaction is a model from the Inkling 2 family"
+    },
+    {
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "accessed_at": "2026-12-18T09:02:17.574700+00:00",
+      "excerpt": "These changes substantially improve the base model over our research preview"
+    },
+    {
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "accessed_at": "2026-12-18T09:02:17.574700+00:00",
+      "excerpt": "The API begins as a preview for a small group of design partners."
+    }
+  ],
+  "ownership_evidence": "Publisher-owned thinkingmachines.ai news; May11 research preview checked separately and does not name this checkpoint."
+},
+{
+  "row": [
+    "landmark-1",
+    "Landmark-1",
+    "Landbase",
+    "2026-12-17",
+    0
+  ],
+  "announcement": "https://landmark.landbase.com/model",
+  "evidence": "Named trained structured-extraction/decision model; hosted service with no public weights.",
+  "evidence_excerpts": [
+    {
+      "url": "https://landmark.landbase.com/model",
+      "accessed_at": "2026-12-18T09:03:32.518465+00:00",
+      "excerpt": "Dec 17, 2026"
+    },
+    {
+      "url": "https://landmark.landbase.com/model",
+      "accessed_at": "2026-12-18T09:03:32.518465+00:00",
+      "excerpt": "Today, we are introducing Landmark-1"
+    },
+    {
+      "url": "https://landmark.landbase.com/model",
+      "accessed_at": "2026-12-18T09:03:32.518465+00:00",
+      "excerpt": "Landmark-1 is available today"
+    }
+  ],
+  "ownership_evidence": "Landbase-owned subdomain, with named Landbase co-founder and CEO authors."
+},
+{
+  "row": [
+    "realtime-stt-1-5",
+    "Realtime STT-1.5",
+    "Inworld",
+    "2026-12-17",
+    0
+  ],
+  "announcement": "https://inworld.ai/blog/introducing-realtime-stt-1-5",
+  "evidence": "Named speech-to-text model upgrade, hosted API.",
+  "evidence_excerpts": [
+    {
+      "url": "https://inworld.ai/blog/introducing-realtime-stt-1-5",
+      "accessed_at": "2026-12-18T09:03:32.724197+00:00",
+      "excerpt": "17 Dec 2026"
+    },
+    {
+      "url": "https://inworld.ai/blog/introducing-realtime-stt-1-5",
+      "accessed_at": "2026-12-18T09:03:32.724197+00:00",
+      "excerpt": "Today we're releasing Realtime STT-1.5"
+    },
+    {
+      "url": "https://inworld.ai/blog/introducing-realtime-stt-1-5",
+      "accessed_at": "2026-12-18T09:03:32.724197+00:00",
+      "excerpt": "$0.10 an hour"
+    }
+  ],
+  "ownership_evidence": "inworld.ai publisher domain and docs.inworld.ai model reference corroborate inworld/inworld-stt-1.5."
+},
+{
+  "row": [
+    "gradium-full-duplex-tts",
+    "Full-Duplex TTS",
+    "Gradium",
+    "2026-12-17",
+    0
+  ],
+  "announcement": "https://gradium.ai/blog/full-duplex-tts-dec-2026",
+  "evidence": "Explicitly announced new multi-speaker audio model, hosted API; not merely an app feature.",
+  "evidence_excerpts": [
+    {
+      "url": "https://gradium.ai/blog/full-duplex-tts-dec-2026",
+      "accessed_at": "2026-12-18T09:03:32.726972+00:00",
+      "excerpt": "December 17, 2026"
+    },
+    {
+      "url": "https://gradium.ai/blog/full-duplex-tts-dec-2026",
+      "accessed_at": "2026-12-18T09:03:32.726972+00:00",
+      "excerpt": "Today we're releasing Full-Duplex TTS , a new model for generating multi-speaker audio"
+    }
+  ],
+  "ownership_evidence": "gradium.ai publisher announcement cross-links docs.gradium.ai/guides/full-duplex-tts."
+},
+{
+  "row": [
+    "granite-switch-4-1-2-8b",
+    "Granite Switch 4.1.2 8B",
+    "IBM",
+    "2026-12-17",
+    1
+  ],
+  "announcement": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+  "evidence": "Named revision behind unchanged repository aliases; new trained Decision adapters and specialist functions. Public Apache-2.0 checkpoints.",
+  "evidence_excerpts": [
+    {
+      "url": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+      "accessed_at": "2026-12-18T09:03:32.520731+00:00",
+      "excerpt": "17 Dec 2026"
+    },
+    {
+      "url": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+      "accessed_at": "2026-12-18T09:03:32.520731+00:00",
+      "excerpt": "we retrained our Decision adapter for Granite 4.1 8B and 30B"
+    },
+    {
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b/raw/main/README.md",
+      "accessed_at": "2026-12-18T09:04:08.149075+00:00",
+      "excerpt": "license: apache-2.0"
+    },
+    {
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b/raw/main/README.md",
+      "accessed_at": "2026-12-18T09:04:08.149075+00:00",
+      "excerpt": "revision 4.1.2"
+    },
+    {
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b/raw/main/README.md",
+      "accessed_at": "2026-12-18T09:04:08.149075+00:00",
+      "excerpt": "December 17, 2026 (revision 4.1.2)"
+    }
+  ],
+  "ownership_evidence": "research.ibm.com links ibm-granite model repositories and generative-computing/granite-switch, verifying ownership."
+},
+{
+  "row": [
+    "granite-switch-4-1-2-30b",
+    "Granite Switch 4.1.2 30B",
+    "IBM",
+    "2026-12-17",
+    1
+  ],
+  "announcement": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+  "evidence": "Named revision behind unchanged repository aliases; new trained Decision adapters and specialist functions. Public Apache-2.0 checkpoints.",
+  "evidence_excerpts": [
+    {
+      "url": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+      "accessed_at": "2026-12-18T09:03:32.520731+00:00",
+      "excerpt": "17 Dec 2026"
+    },
+    {
+      "url": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+      "accessed_at": "2026-12-18T09:03:32.520731+00:00",
+      "excerpt": "we retrained our Decision adapter for Granite 4.1 8B and 30B"
+    },
+    {
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b/raw/main/README.md",
+      "accessed_at": "2026-12-18T09:04:08.211294+00:00",
+      "excerpt": "license: apache-2.0"
+    },
+    {
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b/raw/main/README.md",
+      "accessed_at": "2026-12-18T09:04:08.211294+00:00",
+      "excerpt": "revision 4.1.2"
+    },
+    {
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b/raw/main/README.md",
+      "accessed_at": "2026-12-18T09:04:08.211294+00:00",
+      "excerpt": "December 17, 2026 (revision 4.1.2)"
+    }
+  ],
+  "ownership_evidence": "research.ibm.com links ibm-granite model repositories and generative-computing/granite-switch, verifying ownership."
+},
+{
+  "row": [
+    "embeddinggemma-biomed",
+    "EmbeddingGemma for Biomedicine",
+    "Google",
+    "2026-12-17",
+    1
+  ],
+  "announcement": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "evidence": "Named biomedical multimodal fine-tune. Direct publisher HTML visible date and datePublished both December17, corroborated by HF release notes; search cached December16 differs and is not used.",
+  "evidence_excerpts": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "accessed_at": "2026-12-18T09:03:32.517667+00:00",
+      "excerpt": "Dec 17, 2026"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "accessed_at": "2026-12-18T09:03:32.517667+00:00",
+      "excerpt": "Today, we're releasing EmbeddingGemma for Biomedicine"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "accessed_at": "2026-12-18T09:03:32.517667+00:00",
+      "excerpt": "Download the model: Available today on Hugging Face"
+    }
+  ],
+  "ownership_evidence": "Google publisher blog links google/embeddinggemma-biomed and Google-Health/embeddinggemma-biomed; model card lists Google DeepMind as author."
+},
+{
+  "row": [
+    "tsubaki-3-5",
+    "Tsubaki 3.5",
+    "PixAI",
+    "2026-12-18",
+    0
+  ],
+  "announcement": "https://pixai.art/news/2090522509307789332",
+  "evidence": "Named proprietary anime image model; new provider. Model Focus options are features, not separately named models.",
+  "evidence_excerpts": [
+    {
+      "url": "https://pixai.art/news/2090522509307789332",
+      "accessed_at": "2026-12-18T09:04:07.681776+00:00",
+      "excerpt": "Dec 18, 2026"
+    },
+    {
+      "url": "https://pixai.art/news/2090522509307789332",
+      "accessed_at": "2026-12-18T09:04:07.681776+00:00",
+      "excerpt": "A new chapter begins with Tsubaki 3.5"
+    },
+    {
+      "url": "https://wiki.pixai.art/en/w/Tsubaki_3.5",
+      "accessed_at": "2026-12-18T09:04:51.197123+00:00",
+      "excerpt": "It was released on December 18, 2026"
+    }
+  ],
+  "ownership_evidence": "pixai.art publisher news, docs.pixai.art and publisher-owned wiki linked from news footer establish model attribution."
+},
+{
+  "row": [
+    "tsubaki-3-5-flash",
+    "Tsubaki 3.5 Flash",
+    "PixAI",
+    "2026-12-18",
+    0
+  ],
+  "announcement": "https://wiki.pixai.art/en/w/Tsubaki_3.5_Flash",
+  "evidence": "Distinct named distillation / faster tier, included by policy; hosted model.",
+  "evidence_excerpts": [
+    {
+      "url": "https://wiki.pixai.art/en/w/Tsubaki_3.5_Flash",
+      "accessed_at": "2026-12-18T09:04:51.196743+00:00",
+      "excerpt": "Tsubaki 3.5 Flash is a faster model distilled from Tsubaki 3.5"
+    },
+    {
+      "url": "https://wiki.pixai.art/en/w/Tsubaki_3.5_Flash",
+      "accessed_at": "2026-12-18T09:04:51.196743+00:00",
+      "excerpt": "It was released alongside Tsubaki 3.5 on December 18, 2026"
+    }
+  ],
+  "ownership_evidence": "Publisher-owned wiki linked by pixai.art news footer; pixai.art/tsubaki-3-5 and homepage corroborate Flash as own distilled model. Article body release date used, not wiki creation date."
+},
+{
+  "row": [
+    "muse-realtime-avatar",
+    "Muse Realtime Avatar",
+    "Meta",
+    "2026-09-23",
+    0
+  ],
+  "announcement": "https://research.meta.ai/blog/bringing-your-muse-to-life",
+  "evidence": "Repairs carried missed named video/avatar model. Dated introduction, no public weights. Later app availability does not change first announcement.",
+  "evidence_excerpts": [
+    {
+      "url": "https://research.meta.ai/blog/bringing-your-muse-to-life",
+      "accessed_at": "2026-12-18T09:02:17.574617+00:00",
+      "excerpt": "September 23, 2026"
+    },
+    {
+      "url": "https://research.meta.ai/blog/bringing-your-muse-to-life",
+      "accessed_at": "2026-12-18T09:02:17.574617+00:00",
+      "excerpt": "Today, we’re introducing Muse Realtime Avatar"
+    },
+    {
+      "url": "https://research.meta.ai/blog/bringing-your-muse-to-life",
+      "accessed_at": "2026-12-18T09:02:17.574617+00:00",
+      "excerpt": "Muse Realtime Avatar is an audio-driven, Diffusion Transformer"
+    }
+  ],
+  "ownership_evidence": "Meta-owned research.meta.ai dated research announcement; official newsroom November5 confirms later app rollout."
+},
+{
+  "row": [
+    "avalon-m1-mini",
+    "Avalon-M1-Mini",
+    "General Reasoning",
+    "2026-10-23",
+    0
+  ],
+  "announcement": "https://www.gr.inc/releases/avalon-m1",
+  "evidence": "Repairs carried research preview: named RL-trained model, weights planned but not released. Named public research preview counts even while training continues.",
+  "evidence_excerpts": [
+    {
+      "url": "https://www.gr.inc/releases/avalon-m1",
+      "accessed_at": "2026-12-18T09:04:07.684541+00:00",
+      "excerpt": "Avalon-M1-Mini"
+    },
+    {
+      "url": "https://www.gr.inc/releases/avalon-m1",
+      "accessed_at": "2026-12-18T09:04:07.684541+00:00",
+      "excerpt": "Release the harness and the model weights."
+    },
+    {
+      "url": "https://www.gr.inc/news",
+      "accessed_at": "2026-12-18T09:03:32.518223+00:00",
+      "excerpt": "23 October 2026"
+    },
+    {
+      "url": "https://www.gr.inc/news",
+      "accessed_at": "2026-12-18T09:03:32.518223+00:00",
+      "excerpt": "Introducing Avalon-M1"
+    }
+  ],
+  "ownership_evidence": "gr.inc publisher research page and dated official news index; authors identify General Reasoning."
+}
 ]
