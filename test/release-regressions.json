@@ -3815,5 +3815,115 @@
     }
   ],
   "ownership_evidence": "gr.inc publisher research page and dated official news index; authors identify General Reasoning."
-}
+},
+  {
+    "row": [
+      "jina-embeddings-v5-1-omni-nano",
+      "jina-embeddings-v5.1-omni-nano",
+      "Jina AI",
+      "2026-12-19",
+      1
+    ],
+    "announcement": "https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/",
+    "evidence": "Dated publisher release names both trained multimodal embedding sizes; unchanged architecture does not negate new training. Both weights available under CC BY-NC 4.0."
+  },
+  {
+    "row": [
+      "jina-embeddings-v5-1-omni-small",
+      "jina-embeddings-v5.1-omni-small",
+      "Jina AI",
+      "2026-12-19",
+      1
+    ],
+    "announcement": "https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/",
+    "evidence": "Dated publisher release names both trained multimodal embedding sizes; unchanged architecture does not negate new training. Both weights available under CC BY-NC 4.0."
+  },
+  {
+    "row": [
+      "gemini-helium",
+      "Gemini Helium",
+      "Google",
+      "2026-12-18",
+      0
+    ],
+    "announcement": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "evidence": "Dated introduction of a new hosted model; API changelog corroborates date. No downloadable weights announced."
+  },
+  {
+    "row": [
+      "gpt-live-1-2",
+      "GPT-Live-1.2",
+      "OpenAI",
+      "2026-12-18",
+      0
+    ],
+    "announcement": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "evidence": "New full-duplex audiovisual model introduced in launch post and dated system card; hosted ChatGPT/API."
+  },
+  {
+    "row": [
+      "gpt-live-1-2-quip",
+      "GPT-Live-1.2 Quip",
+      "OpenAI",
+      "2026-12-18",
+      0
+    ],
+    "announcement": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "evidence": "Distinct smaller audio model named in same launch and system card; hosted ChatGPT, no API or open weights."
+  },
+  {
+    "row": [
+      "muse-glimmer-1-5",
+      "Muse Glimmer 1.5",
+      "Meta",
+      "2026-12-18",
+      1
+    ],
+    "announcement": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "evidence": "New 30B multimodal checkpoint; Meta links full precision open weights. Quantizations not separate releases."
+  },
+  {
+    "row": [
+      "flux-stt-v1-5-en",
+      "Flux STT v1.5 English",
+      "Deepgram",
+      "2026-12-17",
+      0
+    ],
+    "announcement": "https://developers.deepgram.com/changelog/2026/12/17",
+    "evidence": "Dated changelog explicitly adds separate English and Multilingual v1.5 models. Existing unversioned aliases still serve v1.0. Hosted service/self-hosted licensed access, not public weights."
+  },
+  {
+    "row": [
+      "flux-stt-v1-5-multi",
+      "Flux STT v1.5 Multilingual",
+      "Deepgram",
+      "2026-12-17",
+      0
+    ],
+    "announcement": "https://developers.deepgram.com/changelog/2026/12/17",
+    "evidence": "Dated changelog explicitly adds separate English and Multilingual v1.5 models. Existing unversioned aliases still serve v1.0. Hosted service/self-hosted licensed access, not public weights."
+  },
+  {
+    "row": [
+      "flux-tts-2026-12-17",
+      "Flux TTS (December 17 update)",
+      "Deepgram",
+      "2026-12-17",
+      0
+    ],
+    "announcement": "https://developers.deepgram.com/changelog/2026/12/17",
+    "evidence": "Named Flux TTS model upgrade behind unchanged aliases explicitly in scope. Date suffix disambiguates release; no invented version number. Hosted/licensed deployment, no public weights."
+  },
+  {
+    "row": [
+      "comfy-tatami",
+      "Comfy Tatami",
+      "Comfy Org",
+      "2026-12-16",
+      1
+    ],
+    "announcement": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+    "evidence": "Named newly trained material-estimation LoRAs; substantive fine-tuning is in scope. Original December16 announcement precedes December18 tracker coverage."
+  }
 ]

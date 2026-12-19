@@ -72,6 +72,8 @@ footer{color:var(--muted);font-size:13px;margin-top:56px;}
 </div>
 <script>
 const CO={
+"Comfy Org":"#5489D8",
+"Deepgram":"#1B9279",
 "Landbase":"#40857A",
 "PixAI":"#B16FD1",
 "General Reasoning":"#657B98",
@@ -140,8 +142,17 @@ SenseTime:"#4B0082",Kyutai:"#31E981",Pipecat:"#AEF78E",
 "Nous Research":"#C96F4A","Thinking Machines Lab":"#0155BF",Linum:"#6D28D9",Meituan:"#FFDE21",
 Zyphra:"#E5484D",Tether:"#009393",OVHcloud:"#000E9C","T-Tech":"#FFDD2D"};
 const MODELS=[
+["jina-embeddings-v5-1-omni-nano","jina-embeddings-v5.1-omni-nano","Jina AI","2026-12-19",1],
+["jina-embeddings-v5-1-omni-small","jina-embeddings-v5.1-omni-small","Jina AI","2026-12-19",1],
+["gemini-helium","Gemini Helium","Google","2026-12-18",0],
+["gpt-live-1-2","GPT-Live-1.2","OpenAI","2026-12-18",0],
+["gpt-live-1-2-quip","GPT-Live-1.2 Quip","OpenAI","2026-12-18",0],
+["muse-glimmer-1-5","Muse Glimmer 1.5","Meta","2026-12-18",1],
 ["tsubaki-3-5","Tsubaki 3.5","PixAI","2026-12-18",0],
 ["tsubaki-3-5-flash","Tsubaki 3.5 Flash","PixAI","2026-12-18",0],
+["flux-stt-v1-5-en","Flux STT v1.5 English","Deepgram","2026-12-17",0],
+["flux-stt-v1-5-multi","Flux STT v1.5 Multilingual","Deepgram","2026-12-17",0],
+["flux-tts-2026-12-17","Flux TTS (December 17 update)","Deepgram","2026-12-17",0],
 ["ocria-1-7-4b","OCRia-1.7-4B","LlamaIndex","2026-12-17",0],
 ["ocria-1-7-2b","OCRia-1.7-2B","LlamaIndex","2026-12-17",0],
 ["mistral-5-nano","Mistral 5 Nano","Mistral","2026-12-17",1],
@@ -153,6 +164,7 @@ const MODELS=[
 ["granite-switch-4-1-2-8b","Granite Switch 4.1.2 8B","IBM","2026-12-17",1],
 ["granite-switch-4-1-2-30b","Granite Switch 4.1.2 30B","IBM","2026-12-17",1],
 ["embeddinggemma-biomed","EmbeddingGemma for Biomedicine","Google","2026-12-17",1],
+["comfy-tatami","Comfy Tatami","Comfy Org","2026-12-16",1],
 ["gemini-titanium","Gemini Titanium","Google","2026-12-16",0],
 ["gemini-live-1","Gemini Live 1","Google","2026-12-16",0],
 ["gemini-live-duplex-1","Gemini Live Duplex 1","Google","2026-12-16",0],
@@ -1001,6 +1013,16 @@ const MODELS=[
 ["gpt-1","GPT-1","OpenAI","2018-06-11",1],
 ];
 const ANN={
+"jina-embeddings-v5-1-omni-nano":"https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/",
+"jina-embeddings-v5-1-omni-small":"https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/",
+"gemini-helium":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+"gpt-live-1-2":"https://openai.com/index/introducing-gpt-live-1-2/",
+"gpt-live-1-2-quip":"https://openai.com/index/introducing-gpt-live-1-2/",
+"muse-glimmer-1-5":"https://research.meta.ai/blog/muse-glimmer-1-5",
+"flux-stt-v1-5-en":"https://developers.deepgram.com/changelog/2026/12/17",
+"flux-stt-v1-5-multi":"https://developers.deepgram.com/changelog/2026/12/17",
+"flux-tts-2026-12-17":"https://developers.deepgram.com/changelog/2026/12/17",
+"comfy-tatami":"https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
 "mistral-5-nano":"https://mistral.ai/news/mistral-5/",
 "mistral-5-flash":"https://mistral.ai/news/mistral-5/",
 "inkling-interaction":"https://thinkingmachines.ai/news/inkling-interaction/",
