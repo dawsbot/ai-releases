@@ -3925,5 +3925,8 @@
     ],
     "announcement": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
     "evidence": "Named newly trained material-estimation LoRAs; substantive fine-tuning is in scope. Original December16 announcement precedes December18 tracker coverage."
-  }
+  },
+  {"row":["intellect-4","INTELLECT-4","Prime Intellect","2026-12-18",1],"announcement":"https://www.primeintellect.ai/blog/intellect-4","evidence":"Publisher announces a distinct, fully post-trained DeepSeek derivative; named substantial post-training is in scope. December18 launch precedes December19 hosting listings."},
+  {"row":["nemotron-labs-cascade-3-30b-a3b","Nemotron-Labs Cascade-3 30B-A3B","NVIDIA","2026-12-18",1],"announcement":"https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/","evidence":"NVIDIA introduces a named open coding model trained with Cascade RL and on-policy distillation. Dated research announcement, not repository creation time."},
+  {"row":["longcat-2-6-flash-preview","LongCat-2.6-Flash-Preview","Meituan","2026-12-18",0],"announcement":"https://longcat.ai/platform/docs/ChangeLog.html","evidence":"Named new preview explicitly announced in publisher API changelog. Preview and efficient-tier releases are in scope. Hosted API release; no downloadable weights found in official organization sweep."}
 ]
