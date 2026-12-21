@@ -1,0 +1,126 @@
+{
+  "purpose": "Regression rows and first-party evidence for missed releases, required by docs/update-policy.md. Validated against live index by the run integrity check; existing tests unchanged.",
+  "entries": [
+    {
+      "slug": "dust-2b",
+      "name": "Dust 2B",
+      "co": "Sandflow",
+      "date": "2026-12-15",
+      "open": 1,
+      "ann": "https://sandflow.ai/press/dust-9b/",
+      "evidence_excerpts": [
+        "December 15, 2026",
+        "Dust 2B",
+        "The weights are open and available on Hugging Face."
+      ],
+      "ownership_evidence": "Publisher press release links its Sandflow Hugging Face collection; organization links back to sandflow.ai.",
+      "supporting_urls": [
+        "https://huggingface.co/Sandflow/dust-research-v1-2b"
+      ]
+    },
+    {
+      "slug": "dust-4b",
+      "name": "Dust 4B",
+      "co": "Sandflow",
+      "date": "2026-12-15",
+      "open": 1,
+      "ann": "https://sandflow.ai/press/dust-9b/",
+      "evidence_excerpts": [
+        "December 15, 2026",
+        "Dust 4B",
+        "The weights are open and available on Hugging Face."
+      ],
+      "ownership_evidence": "Publisher press release links its Sandflow Hugging Face collection; organization links back to sandflow.ai.",
+      "supporting_urls": [
+        "https://huggingface.co/Sandflow/dust-research-v1-4b"
+      ]
+    },
+    {
+      "slug": "dust-9b",
+      "name": "Dust 9B",
+      "co": "Sandflow",
+      "date": "2026-12-15",
+      "open": 1,
+      "ann": "https://sandflow.ai/press/dust-9b/",
+      "evidence_excerpts": [
+        "December 15, 2026",
+        "Dust 9B",
+        "The weights are open and available on Hugging Face."
+      ],
+      "ownership_evidence": "Publisher press release links its Sandflow Hugging Face collection; organization links back to sandflow.ai.",
+      "supporting_urls": [
+        "https://huggingface.co/Sandflow/dust-research-v1-9b"
+      ]
+    },
+    {
+      "slug": "jev-1-16",
+      "name": "Jev 1.16.0",
+      "co": "TypeSafe AI",
+      "date": "2026-12-16",
+      "open": 0,
+      "ann": "https://typesafe.ai/blog/jev-1-16",
+      "evidence_excerpts": [
+        "Dec 16, 2026",
+        "jev-1.16.0",
+        "Our first LTSafe model is"
+      ],
+      "ownership_evidence": "Publisher announcement and pricing describe hosted API model; distinct improvement over previous versions, no public weights.",
+      "supporting_urls": [
+        "https://typesafe.ai/pricing"
+      ]
+    },
+    {
+      "slug": "pi-1",
+      "name": "π₁",
+      "co": "Physical Intelligence",
+      "date": "2026-12-16",
+      "open": 0,
+      "ann": "https://www.pi.website/blog/pi1",
+      "evidence_excerpts": [
+        "December 16, 2026",
+        "Our new model",
+        "We are making our models available to partners through our API."
+      ],
+      "ownership_evidence": "Physical Intelligence publisher announcement; named multimodal reasoning/action research model with partner API beta. No downloadable pi1 weights found; earlier pi0 repositories are not evidence of pi1 weights.",
+      "supporting_urls": []
+    },
+    {
+      "slug": "medgemma-2-26b-a4b-it",
+      "name": "MedGemma 2 26B-A4B IT",
+      "co": "Google",
+      "date": "2026-12-03",
+      "open": 1,
+      "ann": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "evidence_excerpts": [
+        "Dec 03, 2026",
+        "MedGemma 2 26B (MoE)",
+        "MedGemma 2 E4B",
+        "MedGemma 2 is available today on Hugging Face"
+      ],
+      "ownership_evidence": "Google announcement links google/medgemma-2 collection; Google model cards identify both instruction-tuned variants and downloadable weights under Health AI Developer Foundations terms.",
+      "supporting_urls": [
+        "https://huggingface.co/google/medgemma-2-26B-A4B-it?hardware=h100",
+        "https://huggingface.co/google/medgemma-2-E4B-it?hardware=v100-32gb"
+      ]
+    },
+    {
+      "slug": "medgemma-2-e4b-it",
+      "name": "MedGemma 2 E4B IT",
+      "co": "Google",
+      "date": "2026-12-03",
+      "open": 1,
+      "ann": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "evidence_excerpts": [
+        "Dec 03, 2026",
+        "MedGemma 2 26B (MoE)",
+        "MedGemma 2 E4B",
+        "MedGemma 2 is available today on Hugging Face"
+      ],
+      "ownership_evidence": "Google announcement links google/medgemma-2 collection; Google model cards identify both instruction-tuned variants and downloadable weights under Health AI Developer Foundations terms.",
+      "supporting_urls": [
+        "https://huggingface.co/google/medgemma-2-26B-A4B-it?hardware=h100",
+        "https://huggingface.co/google/medgemma-2-E4B-it?hardware=v100-32gb"
+      ]
+    }
+  ]
+}

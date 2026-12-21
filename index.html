@@ -72,6 +72,8 @@ footer{color:var(--muted);font-size:13px;margin-top:56px;}
 </div>
 <script>
 const CO={
+"Physical Intelligence":"#557C92",
+"Sandflow":"#793CFF",
 "Prime Intellect":"#7B78E8",
 "Comfy Org":"#5489D8",
 "Deepgram":"#1B9279",
@@ -180,6 +182,8 @@ const MODELS=[
 ["raven-1","raven-1","LangChain","2026-12-16",0],
 ["molmoweb-2-2b","MolmoWeb 2 2B","Ai2","2026-12-16",1],
 ["guardian-1-decider","Guardian 1 Decider","Perplexity","2026-12-16",0],
+["jev-1-16","Jev 1.16.0","TypeSafe AI","2026-12-16",0],
+["pi-1","π₁","Physical Intelligence","2026-12-16",0],
 ["gemini-decision-2","Gemini Decision 2","Google","2026-12-15",0],
 ["lyria-4","Lyria 4","Google","2026-12-15",0],
 ["vapi-sapien","Vapi Sapien","Vapi","2026-12-15",0],
@@ -194,6 +198,9 @@ const MODELS=[
 ["arrow-2-5","Arrow 2.5","QuiverAI","2026-12-15",0],
 ["arrow-2-5-telos","Arrow 2.5 Telos","QuiverAI","2026-12-15",0],
 ["indra-tiny","Indra Tiny","Datalab","2026-12-15",1],
+["dust-2b","Dust 2B","Sandflow","2026-12-15",1],
+["dust-4b","Dust 4B","Sandflow","2026-12-15",1],
+["dust-9b","Dust 9B","Sandflow","2026-12-15",1],
 ["kreflux-reward-9b","Kreflux-Reward-9B","Kreflux","2026-12-14",1],
 ["seed3d-3-0","Seed3D 3.0","ByteDance","2026-12-14",0],
 ["realtime1-mini-atd","Realtime1-Mini-ATD","Fish Audio","2026-12-14",1],
@@ -320,6 +327,8 @@ const MODELS=[
 ["molmo-3-4b","Molmo 3 4B","Ai2","2026-12-03",1],
 ["mai-transcribe-2-5","MAI Transcribe 2.5","Microsoft AI","2026-12-03",0],
 ["minimax-m4","MiniMax M4","MiniMax","2026-12-03",0],
+["medgemma-2-26b-a4b-it","MedGemma 2 26B-A4B IT","Google","2026-12-03",1],
+["medgemma-2-e4b-it","MedGemma 2 E4B IT","Google","2026-12-03",1],
 ["openthai-2-1-asr-streaming","OpenThai 2.1 ASR Streaming","iApp Technology","2026-12-02",1],
 ["subq-savant","SubQ Savant","Subquadratic","2026-12-02",0],
 ["molmoweb2-27b-stage2","MolmoWeb2-27B (Stage 2 SFT)","Ai2","2026-12-02",1],
@@ -1017,6 +1026,13 @@ const MODELS=[
 ["gpt-1","GPT-1","OpenAI","2018-06-11",1],
 ];
 const ANN={
+"medgemma-2-e4b-it":"https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+"medgemma-2-26b-a4b-it":"https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+"dust-9b":"https://sandflow.ai/press/dust-9b/",
+"dust-4b":"https://sandflow.ai/press/dust-9b/",
+"dust-2b":"https://sandflow.ai/press/dust-9b/",
+"pi-1":"https://www.pi.website/blog/pi1",
+"jev-1-16":"https://typesafe.ai/blog/jev-1-16",
 "intellect-4":"https://www.primeintellect.ai/blog/intellect-4",
 "nemotron-labs-cascade-3-30b-a3b":"https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
 "longcat-2-6-flash-preview":"https://longcat.ai/platform/docs/ChangeLog.html",
