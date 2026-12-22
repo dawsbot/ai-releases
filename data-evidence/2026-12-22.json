@@ -1,0 +1,305 @@
+{
+  "purpose": "Policy-required regression entries and first-party evidence for repaired omissions; existing tests unchanged. Validated against index by run integrity check.",
+  "entries": [
+    {
+      "slug": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "co": "Anthropic",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "evidence_excerpts": [
+        "Dec 21, 2026",
+        "Claude Opus 5.6"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Hosted proprietary models; publisher availability section lists Claude and API access, not downloadable weights."
+    },
+    {
+      "slug": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "co": "Anthropic",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "evidence_excerpts": [
+        "Dec 21, 2026",
+        "Claude Sonnet 5.6"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Hosted proprietary models; publisher availability section lists Claude and API access, not downloadable weights."
+    },
+    {
+      "slug": "gpt-ada",
+      "name": "GPT-Ada",
+      "co": "OpenAI",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://openai.com/index/voyager/",
+      "evidence_excerpts": [
+        "GPT-Ada",
+        "Published December 21, 2026",
+        "invitation-only preview"
+      ],
+      "supporting_urls": [
+        "https://deploymentsafety.openai.com/gpt-ada"
+      ],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Publicly announced limited-access preview counts; date corroborated by publisher system card. No public weights."
+    },
+    {
+      "slug": "subq-savant-1-5",
+      "name": "SubQ Savant 1.5",
+      "co": "Subquadratic",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://subq.ai/subq-savant-1-5",
+      "evidence_excerpts": [
+        "December 21, 2026",
+        "A new checkpoint",
+        "subq-savant-1.5"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Hosted proprietary API checkpoint; distinct from existing Savant, not an API availability reannouncement."
+    },
+    {
+      "slug": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "co": "Moonshot AI",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+      "evidence_excerpts": [
+        "December 21, 2026",
+        "K3.2 Flash",
+        "open the model weights in the coming weeks"
+      ],
+      "supporting_urls": [
+        "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+      ],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Earlier dated official Code announcement takes precedence over December22 blog/social; weights promised later, currently closed."
+    },
+    {
+      "slug": "lfm3-1-7b-dflash2",
+      "name": "LFM3-1.7B-DFlash2",
+      "co": "Liquid AI",
+      "date": "2026-12-21",
+      "open": 1,
+      "ann": "https://www.liquid.ai/blog/lfm3-dflash2",
+      "evidence_excerpts": [
+        "DEC 21, 2026",
+        "we train two drafters",
+        "LFM3-1.7B-DFlash2",
+        "license_name: lfm1.0"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2/raw/main/README.md"
+      ],
+      "ownership_evidence": "Publisher-owned official domain; supporting repository links cross-checked from publisher announcement.",
+      "verification_notes": "Separately trained draft models, not quantizations of target weights. Publisher links LiquidAI collection; cards link back to Liquid AI. Earlier rasyosef DSpark is a different publisher/checkpoint, not this LiquidAI release."
+    },
+    {
+      "slug": "lfm3-1-7b-dspark",
+      "name": "LFM3-1.7B-DSpark",
+      "co": "Liquid AI",
+      "date": "2026-12-21",
+      "open": 1,
+      "ann": "https://www.liquid.ai/blog/lfm3-dflash2",
+      "evidence_excerpts": [
+        "DEC 21, 2026",
+        "we also release DSpark drafters",
+        "LFM3-1.7B-DSpark",
+        "license_name: lfm1.0"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/LiquidAI/LFM3-1.7B-DSpark/raw/main/README.md"
+      ],
+      "ownership_evidence": "Publisher-owned official domain; supporting repository links cross-checked from publisher announcement.",
+      "verification_notes": "Separately trained draft models, not quantizations of target weights. Publisher links LiquidAI collection; cards link back to Liquid AI. Earlier rasyosef DSpark is a different publisher/checkpoint, not this LiquidAI release."
+    },
+    {
+      "slug": "lfm3-vl-2b-dflash2",
+      "name": "LFM3-VL-2B-DFlash2",
+      "co": "Liquid AI",
+      "date": "2026-12-21",
+      "open": 1,
+      "ann": "https://www.liquid.ai/blog/lfm3-dflash2",
+      "evidence_excerpts": [
+        "DEC 21, 2026",
+        "we train two drafters",
+        "LFM3-VL-2B-DFlash2",
+        "license_name: lfm1.0"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2/raw/main/README.md"
+      ],
+      "ownership_evidence": "Publisher-owned official domain; supporting repository links cross-checked from publisher announcement.",
+      "verification_notes": "Separately trained draft models, not quantizations of target weights. Publisher links LiquidAI collection; cards link back to Liquid AI. Earlier rasyosef DSpark is a different publisher/checkpoint, not this LiquidAI release."
+    },
+    {
+      "slug": "lfm3-vl-2b-dspark",
+      "name": "LFM3-VL-2B-DSpark",
+      "co": "Liquid AI",
+      "date": "2026-12-21",
+      "open": 1,
+      "ann": "https://www.liquid.ai/blog/lfm3-dflash2",
+      "evidence_excerpts": [
+        "DEC 21, 2026",
+        "we also release DSpark drafters",
+        "LFM3-VL-2B-DSpark",
+        "license_name: lfm1.0"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/LiquidAI/LFM3-VL-2B-DSpark/raw/main/README.md"
+      ],
+      "ownership_evidence": "Publisher-owned official domain; supporting repository links cross-checked from publisher announcement.",
+      "verification_notes": "Separately trained draft models, not quantizations of target weights. Publisher links LiquidAI collection; cards link back to Liquid AI. Earlier rasyosef DSpark is a different publisher/checkpoint, not this LiquidAI release."
+    },
+    {
+      "slug": "martel",
+      "name": "Martel",
+      "co": "World Labs",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://www.worldlabs.ai/blog/martel",
+      "evidence_excerpts": [
+        "December 21, 2026",
+        "Martel builds on the Atlas base model,",
+        "finetuning it to additionally generate native 3D data."
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Named research fine-tune; announcement has demonstrations and technical report, no public weight download. Research releases are in scope."
+    },
+    {
+      "slug": "lumen-extract-flash",
+      "name": "Lumen Extract Flash",
+      "co": "Datalab",
+      "date": "2026-12-14",
+      "open": 0,
+      "ann": "https://www.datalab.to/blog/introducing-lumen-extract-flash",
+      "evidence_excerpts": [
+        "December 14, 2026",
+        "our newest model",
+        "extraction_mode"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Publisher explicitly describes a new named model, accessed through hosted extraction API; not SDK-only."
+    },
+    {
+      "slug": "nova-3-2026-12-02",
+      "name": "Nova-3 (December 2 update)",
+      "co": "Deepgram",
+      "date": "2026-12-02",
+      "open": 0,
+      "ann": "https://developers.deepgram.com/changelog/2026/12/2",
+      "evidence_excerpts": [
+        "December 2, 2026",
+        "Nova-3 monolingual models",
+        "Deepgram account representative"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Named Nova-3 checkpoint upgrade behind unchanged aliases. One dated family entry covers all explicitly enumerated language/batch/streaming variants in the linked announcement; licensed self-host access is not public open weights."
+    },
+    {
+      "slug": "nova-3-2026-12-09",
+      "name": "Nova-3 (December 9 update)",
+      "co": "Deepgram",
+      "date": "2026-12-09",
+      "open": 0,
+      "ann": "https://developers.deepgram.com/changelog/2026/12/9",
+      "evidence_excerpts": [
+        "December 9, 2026",
+        "Nova-3 monolingual models",
+        "Deepgram account representative"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Named Nova-3 checkpoint upgrade behind unchanged aliases. One dated family entry covers all explicitly enumerated language/batch/streaming variants in the linked announcement; licensed self-host access is not public open weights."
+    },
+    {
+      "slug": "nova-3-2026-12-10",
+      "name": "Nova-3 (December 10 update)",
+      "co": "Deepgram",
+      "date": "2026-12-10",
+      "open": 0,
+      "ann": "https://developers.deepgram.com/changelog/2026/12/10",
+      "evidence_excerpts": [
+        "December 10, 2026",
+        "Nova-3 monolingual models",
+        "Deepgram account representative"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Named Nova-3 checkpoint upgrade behind unchanged aliases. One dated family entry covers all explicitly enumerated language/batch/streaming variants in the linked announcement; licensed self-host access is not public open weights."
+    },
+    {
+      "slug": "nova-3-2026-12-15",
+      "name": "Nova-3 (December 15 update)",
+      "co": "Deepgram",
+      "date": "2026-12-15",
+      "open": 0,
+      "ann": "https://developers.deepgram.com/changelog/2026/12/15",
+      "evidence_excerpts": [
+        "December 15, 2026",
+        "Nova-3 monolingual models",
+        "Deepgram account representative"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Named Nova-3 checkpoint upgrade behind unchanged aliases. One dated family entry covers all explicitly enumerated language/batch/streaming variants in the linked announcement; licensed self-host access is not public open weights."
+    },
+    {
+      "slug": "nova-3-2026-12-21",
+      "name": "Nova-3 (December 21 update)",
+      "co": "Deepgram",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://developers.deepgram.com/changelog/2026/12/21",
+      "evidence_excerpts": [
+        "December 21, 2026",
+        "Nova-3 monolingual models",
+        "Deepgram account representative"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Named Nova-3 checkpoint upgrade behind unchanged aliases. One dated family entry covers all explicitly enumerated language/batch/streaming variants in the linked announcement; licensed self-host access is not public open weights."
+    },
+    {
+      "slug": "think-fast-2026-12-11",
+      "name": "Think-Fast (December 11 update)",
+      "co": "Deepgram",
+      "date": "2026-12-11",
+      "open": 0,
+      "ann": "https://developers.deepgram.com/changelog/2026/12/11",
+      "evidence_excerpts": [
+        "December 11, 2026",
+        "new version of the Deepgram Think-Fast LLM"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Named model upgrade behind think-fast alias; hosted early access."
+    },
+    {
+      "slug": "flux-tts-2026-12-02",
+      "name": "Flux TTS (December 2 update)",
+      "co": "Deepgram",
+      "date": "2026-12-02",
+      "open": 0,
+      "ann": "https://developers.deepgram.com/changelog/2026/12/2",
+      "evidence_excerpts": [
+        "Dec 2, 2026",
+        "model update improves pronunciation and pacing"
+      ],
+      "supporting_urls": [],
+      "ownership_evidence": "Publisher-owned official announcement and documentation.",
+      "verification_notes": "Model upgrade explicitly announced alongside new voices; hosted endpoint, not voices-only product update."
+    }
+  ]
+}
