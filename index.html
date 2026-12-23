@@ -72,6 +72,7 @@ footer{color:var(--muted);font-size:13px;margin-top:56px;}
 </div>
 <script>
 const CO={
+"Ridlo Abelian":"#24856B",
 "Physical Intelligence":"#557C92",
 "Sandflow":"#793CFF",
 "Prime Intellect":"#7B78E8",
@@ -145,6 +146,10 @@ SenseTime:"#4B0082",Kyutai:"#31E981",Pipecat:"#AEF78E",
 "Nous Research":"#C96F4A","Thinking Machines Lab":"#0155BF",Linum:"#6D28D9",Meituan:"#FFDE21",
 Zyphra:"#E5484D",Tether:"#009393",OVHcloud:"#000E9C","T-Tech":"#FFDD2D"};
 const MODELS=[
+["voxtral-mini-tts-3-1","Voxtral Mini TTS 3.1","Mistral","2026-12-21",0],
+["voxtral-small-transcribe-3-1","Voxtral Small Transcribe 3.1","Mistral","2026-12-21",0],
+["voxtral-mini-transcribe-realtime-3-1","Voxtral Mini Transcribe Realtime 3.1","Mistral","2026-12-21",0],
+["voxtral-mini-transcribe-3-1","Voxtral Mini Transcribe 3.1","Mistral","2026-12-21",0],
 ["claude-opus-5-6","Claude Opus 5.6","Anthropic","2026-12-21",0],
 ["claude-sonnet-5-6","Claude Sonnet 5.6","Anthropic","2026-12-21",0],
 ["gpt-ada","GPT-Ada","OpenAI","2026-12-21",0],
@@ -181,6 +186,7 @@ const MODELS=[
 ["granite-switch-4-1-2-8b","Granite Switch 4.1.2 8B","IBM","2026-12-17",1],
 ["granite-switch-4-1-2-30b","Granite Switch 4.1.2 30B","IBM","2026-12-17",1],
 ["embeddinggemma-biomed","EmbeddingGemma for Biomedicine","Google","2026-12-17",1],
+["eleven-lipsync","Eleven Lipsync","ElevenLabs","2026-12-17",0],
 ["comfy-tatami","Comfy Tatami","Comfy Org","2026-12-16",1],
 ["gemini-titanium","Gemini Titanium","Google","2026-12-16",0],
 ["gemini-live-1","Gemini Live 1","Google","2026-12-16",0],
@@ -195,6 +201,10 @@ const MODELS=[
 ["guardian-1-decider","Guardian 1 Decider","Perplexity","2026-12-16",0],
 ["jev-1-16","Jev 1.16.0","TypeSafe AI","2026-12-16",0],
 ["pi-1","π₁","Physical Intelligence","2026-12-16",0],
+["voice-design-v4","Voice Design v4","ElevenLabs","2026-12-16",0],
+["nusacode-8b-v1-0","NusaCode-8B v1.0","Ridlo Abelian","2026-12-16",1],
+["nusaagri-8b-v1-0","NusaAgri-8B v1.0","Ridlo Abelian","2026-12-16",1],
+["nusadoc-v3-0","NusaDoc v3.0","Ridlo Abelian","2026-12-16",1],
 ["gemini-decision-2","Gemini Decision 2","Google","2026-12-15",0],
 ["lyria-4","Lyria 4","Google","2026-12-15",0],
 ["vapi-sapien","Vapi Sapien","Vapi","2026-12-15",0],
@@ -213,6 +223,7 @@ const MODELS=[
 ["dust-4b","Dust 4B","Sandflow","2026-12-15",1],
 ["dust-9b","Dust 9B","Sandflow","2026-12-15",1],
 ["nova-3-2026-12-15","Nova-3 (December 15 update)","Deepgram","2026-12-15",0],
+["eleven-dubbing-v2-5","Eleven Dubbing v2.5","ElevenLabs","2026-12-15",0],
 ["kreflux-reward-9b","Kreflux-Reward-9B","Kreflux","2026-12-14",1],
 ["seed3d-3-0","Seed3D 3.0","ByteDance","2026-12-14",0],
 ["realtime1-mini-atd","Realtime1-Mini-ATD","Fish Audio","2026-12-14",1],
@@ -1044,6 +1055,16 @@ const MODELS=[
 ["gpt-1","GPT-1","OpenAI","2018-06-11",1],
 ];
 const ANN={
+"voxtral-mini-tts-3-1":"https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+"voxtral-small-transcribe-3-1":"https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+"voxtral-mini-transcribe-realtime-3-1":"https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+"voxtral-mini-transcribe-3-1":"https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+"eleven-dubbing-v2-5":"https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+"nusadoc-v3-0":"https://huggingface.co/blog/ridloabelian/nusastack-v2-3-14-model-sovereign-indonesian-ai",
+"nusaagri-8b-v1-0":"https://huggingface.co/blog/ridloabelian/nusastack-v2-3-14-model-sovereign-indonesian-ai",
+"nusacode-8b-v1-0":"https://huggingface.co/blog/ridloabelian/nusastack-v2-3-14-model-sovereign-indonesian-ai",
+"voice-design-v4":"https://elevenlabs.io/blog/voice-design-v4",
+"eleven-lipsync":"https://elevenlabs.io/blog/eleven-lipsync",
 "claude-opus-5-6":"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
 "claude-sonnet-5-6":"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
 "gpt-ada":"https://openai.com/index/voyager/",

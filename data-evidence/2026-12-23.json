@@ -1,0 +1,194 @@
+{
+  "purpose": "Policy-required regression rows for repaired omissions; existing test files unchanged. Checked by run integrity script.",
+  "entries": [
+    {
+      "slug": "voxtral-mini-transcribe-3-1",
+      "name": "Voxtral Mini Transcribe 3.1",
+      "co": "Mistral",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "evidence_excerpts": [
+        "Voxtral Mini Transcribe 3.1",
+        "December 21, 2026",
+        "Public Preview · Mistral-Hosted (API & AI Studio)"
+      ],
+      "supporting_urls": [
+        "https://legal.mistral.ai/ai-governance/models/voxtral-3/"
+      ],
+      "ownership_evidence": "Publisher-owned Mistral documentation and legal lifecycle table.",
+      "verification_notes": "December22 audit reported web/direct disagreement (December16 vs21). Fresh December23 live web search, web open and direct HTTP now consistently give December21 for all four model versions; dated release-note route announces the four newly available models. Hosted API previews; no public weights listed."
+    },
+    {
+      "slug": "voxtral-mini-transcribe-realtime-3-1",
+      "name": "Voxtral Mini Transcribe Realtime 3.1",
+      "co": "Mistral",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "evidence_excerpts": [
+        "Voxtral Mini Transcribe Realtime 3.1",
+        "December 21, 2026",
+        "Public Preview · Mistral-Hosted (API & AI Studio)"
+      ],
+      "supporting_urls": [
+        "https://legal.mistral.ai/ai-governance/models/voxtral-3/"
+      ],
+      "ownership_evidence": "Publisher-owned Mistral documentation and legal lifecycle table.",
+      "verification_notes": "December22 audit reported web/direct disagreement (December16 vs21). Fresh December23 live web search, web open and direct HTTP now consistently give December21 for all four model versions; dated release-note route announces the four newly available models. Hosted API previews; no public weights listed."
+    },
+    {
+      "slug": "voxtral-small-transcribe-3-1",
+      "name": "Voxtral Small Transcribe 3.1",
+      "co": "Mistral",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "evidence_excerpts": [
+        "Voxtral Small Transcribe 3.1",
+        "December 21, 2026",
+        "Public Preview · Mistral-Hosted (API & AI Studio)"
+      ],
+      "supporting_urls": [
+        "https://legal.mistral.ai/ai-governance/models/voxtral-3/"
+      ],
+      "ownership_evidence": "Publisher-owned Mistral documentation and legal lifecycle table.",
+      "verification_notes": "December22 audit reported web/direct disagreement (December16 vs21). Fresh December23 live web search, web open and direct HTTP now consistently give December21 for all four model versions; dated release-note route announces the four newly available models. Hosted API previews; no public weights listed."
+    },
+    {
+      "slug": "voxtral-mini-tts-3-1",
+      "name": "Voxtral Mini TTS 3.1",
+      "co": "Mistral",
+      "date": "2026-12-21",
+      "open": 0,
+      "ann": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "evidence_excerpts": [
+        "Voxtral Mini TTS 3.1",
+        "December 21, 2026",
+        "Public Preview · Mistral-Hosted (API & AI Studio)"
+      ],
+      "supporting_urls": [
+        "https://legal.mistral.ai/ai-governance/models/voxtral-3/"
+      ],
+      "ownership_evidence": "Publisher-owned Mistral documentation and legal lifecycle table.",
+      "verification_notes": "December22 audit reported web/direct disagreement (December16 vs21). Fresh December23 live web search, web open and direct HTTP now consistently give December21 for all four model versions; dated release-note route announces the four newly available models. Hosted API previews; no public weights listed."
+    },
+    {
+      "slug": "eleven-lipsync",
+      "name": "Eleven Lipsync",
+      "co": "ElevenLabs",
+      "date": "2026-12-17",
+      "open": 0,
+      "ann": "https://elevenlabs.io/blog/eleven-lipsync",
+      "evidence_excerpts": [
+        "Eleven Lipsync",
+        "Dec 17, 2026",
+        "ElevenAPI"
+      ],
+      "supporting_urls": [
+        "https://elevenlabs.io/docs/changelog/2026/12/21"
+      ],
+      "ownership_evidence": "Publisher-owned elevenlabs.io announcement and API changelog.",
+      "verification_notes": "Named hosted model; launch post is earlier than December 21 API changelog. No downloadable weights offered."
+    },
+    {
+      "slug": "voice-design-v4",
+      "name": "Voice Design v4",
+      "co": "ElevenLabs",
+      "date": "2026-12-16",
+      "open": 0,
+      "ann": "https://elevenlabs.io/blog/voice-design-v4",
+      "evidence_excerpts": [
+        "Voice Design v4",
+        "Dec 16, 2026",
+        "ElevenCreative"
+      ],
+      "supporting_urls": [
+        "https://elevenlabs.io/docs/changelog/2026/12/21"
+      ],
+      "ownership_evidence": "Publisher-owned elevenlabs.io announcement and API changelog.",
+      "verification_notes": "Named hosted model; launch post is earlier than December 21 API changelog. No downloadable weights offered."
+    },
+    {
+      "slug": "nusacode-8b-v1-0",
+      "name": "NusaCode-8B v1.0",
+      "co": "Ridlo Abelian",
+      "date": "2026-12-16",
+      "open": 1,
+      "ann": "https://huggingface.co/blog/ridloabelian/nusastack-v2-3-14-model-sovereign-indonesian-ai",
+      "evidence_excerpts": [
+        "NusaCode-8B v1.0",
+        "Published December 16, 2026",
+        "14 open-weight models"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/ridloabelian/nusacode-qwen3-8b-lora",
+        "https://huggingface.co/ridloabelian",
+        "https://ridlo.id/papers/nusastack",
+        "https://arxiv.org/abs/2612.31735"
+      ],
+      "ownership_evidence": "Author Ridlo Abelian links the same HF account in the authored arXiv paper; HF profile links ridlo.id and GitHub/ridloabelian; author-owned announcement links model adapters.",
+      "verification_notes": "Distinct named trained fine-tune, not a quantization-only repack. December 16 Wave 5 announcement explicitly introduces these models; older December 10 project page describes v2.1 and NusaDoc v2. Announcement identifies released weights and file details. Direct HF HTTP was rate limited; live web retrieved announcement and cards."
+    },
+    {
+      "slug": "nusaagri-8b-v1-0",
+      "name": "NusaAgri-8B v1.0",
+      "co": "Ridlo Abelian",
+      "date": "2026-12-16",
+      "open": 1,
+      "ann": "https://huggingface.co/blog/ridloabelian/nusastack-v2-3-14-model-sovereign-indonesian-ai",
+      "evidence_excerpts": [
+        "NusaAgri-8B v1.0",
+        "Published December 16, 2026",
+        "14 open-weight models"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/ridloabelian/nusaagri-qwen3-8b-lora",
+        "https://huggingface.co/ridloabelian",
+        "https://ridlo.id/papers/nusastack",
+        "https://arxiv.org/abs/2612.31735"
+      ],
+      "ownership_evidence": "Author Ridlo Abelian links the same HF account in the authored arXiv paper; HF profile links ridlo.id and GitHub/ridloabelian; author-owned announcement links model adapters.",
+      "verification_notes": "Distinct named trained fine-tune, not a quantization-only repack. December 16 Wave 5 announcement explicitly introduces these models; older December 10 project page describes v2.1 and NusaDoc v2. Announcement identifies released weights and file details. Direct HF HTTP was rate limited; live web retrieved announcement and cards."
+    },
+    {
+      "slug": "nusadoc-v3-0",
+      "name": "NusaDoc v3.0",
+      "co": "Ridlo Abelian",
+      "date": "2026-12-16",
+      "open": 1,
+      "ann": "https://huggingface.co/blog/ridloabelian/nusastack-v2-3-14-model-sovereign-indonesian-ai",
+      "evidence_excerpts": [
+        "NusaDoc v3.0",
+        "Published December 16, 2026",
+        "14 open-weight models"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/ridloabelian/nusadoc-v3-qwen3-vl-8b-lora",
+        "https://huggingface.co/ridloabelian",
+        "https://ridlo.id/papers/nusastack",
+        "https://arxiv.org/abs/2612.31735"
+      ],
+      "ownership_evidence": "Author Ridlo Abelian links the same HF account in the authored arXiv paper; HF profile links ridlo.id and GitHub/ridloabelian; author-owned announcement links model adapters.",
+      "verification_notes": "Distinct named trained fine-tune, not a quantization-only repack. December 16 Wave 5 announcement explicitly introduces these models; older December 10 project page describes v2.1 and NusaDoc v2. Announcement identifies released weights and file details. Direct HF HTTP was rate limited; live web retrieved announcement and cards."
+    },
+    {
+      "slug": "eleven-dubbing-v2-5",
+      "name": "Eleven Dubbing v2.5",
+      "co": "ElevenLabs",
+      "date": "2026-12-15",
+      "open": 0,
+      "ann": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "evidence_excerpts": [
+        "Eleven Dubbing v2.5",
+        "Dec 15, 2026",
+        "ElevenAPI"
+      ],
+      "supporting_urls": [
+        "https://elevenlabs.io/docs/changelog/2026/12/21"
+      ],
+      "ownership_evidence": "Publisher-owned elevenlabs.io announcement and API changelog.",
+      "verification_notes": "Named hosted model; launch post is earlier than December 21 API changelog. No downloadable weights offered."
+    }
+  ]
+}
