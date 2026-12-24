@@ -1,0 +1,209 @@
+{
+  "purpose": "Policy-required regression rows for repaired omissions; checked against live data by run integrity script. Tests and policy unchanged.",
+  "entries": [
+    {
+      "slug": "nova-3-2026-12-24",
+      "name": "Nova-3 (December 24 update)",
+      "co": "Deepgram",
+      "date": "2026-12-24",
+      "open": 0,
+      "ann": "https://developers.deepgram.com/changelog/2026/12/24",
+      "evidence_excerpts": [
+        "December 24, 2026",
+        "Updated Nova-3 Models for Estonian",
+        "the updates are live for all users"
+      ],
+      "supporting_urls": [
+        "https://developers.deepgram.com/docs/models-languages-overview"
+      ],
+      "ownership_evidence": "Deepgram-owned API documentation.",
+      "verification_notes": "New Estonian batch and streaming checkpoints behind unchanged aliases; hosted and customer-licensed downloads, no public weights. Direct HTTP verifies content despite web-tool error."
+    },
+    {
+      "slug": "nova-3-2026-12-23",
+      "name": "Nova-3 (December 23 update)",
+      "co": "Deepgram",
+      "date": "2026-12-23",
+      "open": 0,
+      "ann": "https://developers.deepgram.com/changelog/2026/12/23",
+      "evidence_excerpts": [
+        "December 23, 2026",
+        "Updated Nova-3 Models for French, Georgian, and German",
+        "the updates are live for all users"
+      ],
+      "supporting_urls": [
+        "https://developers.deepgram.com/docs/models-languages-overview"
+      ],
+      "ownership_evidence": "Deepgram-owned API documentation.",
+      "verification_notes": "New French and Georgian batch and German batch/streaming checkpoints; unchanged API names do not exclude releases. Public weights not offered."
+    },
+    {
+      "slug": "gemini-helium-for-cyber",
+      "name": "Gemini Helium for cyber",
+      "co": "Google",
+      "date": "2026-12-23",
+      "open": 0,
+      "ann": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "evidence_excerpts": [
+        "December 23, 2026",
+        "Gemini Helium for cyber",
+        "gemini-helium-cyber-permissive"
+      ],
+      "supporting_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+      ],
+      "ownership_evidence": "Google-owned release notes, model documentation and announcement.",
+      "verification_notes": "December 23 editor note separately announces named cyber variant; original Helium December18 is already present. Hosted Fairwind allowlist model, no public weights. Release metadata only reviewed."
+    },
+    {
+      "slug": "pangram-4-2",
+      "name": "Pangram 4.2",
+      "co": "Pangram Labs",
+      "date": "2026-12-23",
+      "open": 0,
+      "ann": "https://www.pangram.com/research/model-card/pangram-4-2",
+      "evidence_excerpts": [
+        "Pangram 4.2",
+        "December 23, 2026",
+        "retraining of our previous models"
+      ],
+      "supporting_urls": [
+        "https://www.pangram.com/research",
+        "https://docs.pangram.com"
+      ],
+      "ownership_evidence": "Publisher Pangram Labs names itself in its model card; official site links API documentation.",
+      "verification_notes": "Named detection model with substantial new synthetic training data; hosted product and API, no public weights offered."
+    },
+    {
+      "slug": "nemotron-labs-dory2-0-4b",
+      "name": "Nemotron-Labs Dory2.0 4B",
+      "co": "NVIDIA",
+      "date": "2026-12-22",
+      "open": 1,
+      "ann": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "evidence_excerpts": [
+        "Published: December 22, 2026",
+        "Nemotron-Labs Dory2.0 4B",
+        "open weights in BF16, NVFP4 and GGUF formats"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+      ],
+      "ownership_evidence": "NVIDIA research page directly links the nvidia Hugging Face model cards.",
+      "verification_notes": "New trained looped model; formats are one checkpoint, not separate releases. Card corroborates December22 release."
+    },
+    {
+      "slug": "neutts-mini-1",
+      "name": "NeuTTS Mini 1",
+      "co": "Neuphonic",
+      "date": "2026-12-22",
+      "open": 1,
+      "ann": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+      "evidence_excerpts": [
+        "22 December 2026",
+        "NeuTTS Mini 1",
+        "Weights are on"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/neuphonic/neutts-mini-1",
+        "https://github.com/neuphonic/neutts"
+      ],
+      "ownership_evidence": "Neuphonic announcement directly links its HF weights and GitHub repository.",
+      "verification_notes": "New named on-device speech model under Neuphonic Open License. Open flag denotes downloadable weights, not unrestricted OSI license. No audio fetched or generated."
+    },
+    {
+      "slug": "zonos3-small",
+      "name": "ZONOS3-Small",
+      "co": "Zyphra",
+      "date": "2026-12-22",
+      "open": 1,
+      "ann": "https://www.zyphra.com/our-work/zonos3-small",
+      "evidence_excerpts": [
+        "December 22, 2026",
+        "We are releasing ZONOS3-Small Apache 2.0"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/Zyphra/ZONOS3-Small",
+        "https://github.com/zyphra/zonos3-small"
+      ],
+      "ownership_evidence": "Zyphra-owned announcement directly links official HF and GitHub repositories.",
+      "verification_notes": "Named 61B/3.9B-active audio-language model. No samples played or generated."
+    },
+    {
+      "slug": "loyal-puli-30b",
+      "name": "Loyal Puli 30B",
+      "co": "Loyal AI",
+      "date": "2026-12-22",
+      "open": 1,
+      "ann": "https://loyal.ai/puli",
+      "evidence_excerpts": [
+        "Loyal Puli 30B",
+        "22 December 2026",
+        "first checkpoint",
+        "still training it",
+        "Download on Hugging Face"
+      ],
+      "supporting_urls": [
+        "https://huggingface.co/LoyalAI/Loyal-Puli-30B"
+      ],
+      "ownership_evidence": "Publisher website links LoyalAI/Loyal-Puli-30B; card identifies source training and custom license.",
+      "verification_notes": "Trained ternary derivative of Muse Glimmer 1.5, not unchanged-weight repack. Public first checkpoint; continuing training does not exclude preview. Direct HTTP403 resolved with full first-party web-tool content. Custom license restricts Anthropic."
+    },
+    {
+      "slug": "laser-blue",
+      "name": "Laser Blue",
+      "co": "Fortytwo",
+      "date": "2026-12-22",
+      "open": 0,
+      "ann": "https://laser.fortytwo.network/",
+      "evidence_excerpts": [
+        "Laser Blue",
+        "first post-trained model"
+      ],
+      "supporting_urls": [
+        "https://x.com/fortytwo/status/2135431012314407203",
+        "https://x.com/fortytwo/status/2135786530879013323",
+        "https://docs.fortytwo.network"
+      ],
+      "ownership_evidence": "Official website/docs link fortytwo X account and Fortytwo-Network repositories; X-owned oEmbed returns post and author.",
+      "verification_notes": "First named public announcement December22 precedes December23 launch; dated X oEmbed saved in audit. Substantial trained adapter over DeepSeek, hosted API/on-prem access; no public weights offered.",
+      "dated_source_excerpt": {
+        "url": "https://x.com/fortytwo/status/2135431012314407203",
+        "excerpts": [
+          "Laser Blue, available tomorrow",
+          "December 22, 2026"
+        ]
+      }
+    },
+    {
+      "slug": "everworld-omni-1-0",
+      "name": "EverWorld Omni 1.0",
+      "co": "EverWorld",
+      "date": "2026-12-21",
+      "open": 1,
+      "ann": "https://everworld.games/en/omni/",
+      "evidence_excerpts": [
+        "EverWorld Omni 1.0",
+        "33B"
+      ],
+      "supporting_urls": [
+        "https://everworld.games/en/",
+        "https://github.com/everworld-games/EverWorld-Omni",
+        "https://huggingface.co/EverWorld/EverWorld-Omni-1.0"
+      ],
+      "ownership_evidence": "Publisher site and everworld-games GitHub cross-link; both link the EverWorld Hugging Face weights.",
+      "verification_notes": "First named project announcement December21; December23 weights availability is not new announcement date. Substantial MiniMax-H3 fine-tune; downloadable gated weights under territory-limited MiniMax H3 license; no license accepted or media fetched.",
+      "dated_source_excerpt": {
+        "url": "https://github.com/everworld-games/EverWorld-Omni",
+        "excerpts": [
+          "2026-12-21",
+          "project page",
+          "goes live",
+          "2026-12-23",
+          "50-step Base weights"
+        ]
+      }
+    }
+  ]
+}
