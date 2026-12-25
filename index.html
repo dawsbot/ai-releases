@@ -72,6 +72,9 @@ footer{color:var(--muted);font-size:13px;margin-top:56px;}
 </div>
 <script>
 const CO={
+"Voyager":"#657CD4",
+"Sixth Sense Labs":"#397E85",
+"Pulse Labs":"#A66B40",
 "Pangram Labs":"#6D78B5",
 "Loyal AI":"#648D65",
 "Fortytwo":"#467CCB",
@@ -150,7 +153,13 @@ SenseTime:"#4B0082",Kyutai:"#31E981",Pipecat:"#AEF78E",
 "Nous Research":"#C96F4A","Thinking Machines Lab":"#0155BF",Linum:"#6D28D9",Meituan:"#FFDE21",
 Zyphra:"#E5484D",Tether:"#009393",OVHcloud:"#000E9C","T-Tech":"#FFDD2D"};
 const MODELS=[
+["mobius-1","MOBIUS-1","vLLM-SR","2026-12-24",1],
+["trellis-2-turbo","TRELLIS.2 Turbo","Voyager","2026-12-24",1],
 ["nova-3-2026-12-24","Nova-3 (December 24 update)","Deepgram","2026-12-24",0],
+["minicpm-o-5-5","MiniCPM-o 5.5","OpenBMB","2026-12-23",0],
+["ultra-ocr","Ultra OCR","Pulse Labs","2026-12-23",0],
+["caspian-ocr-mini","Caspian OCR Mini","Pulse Labs","2026-12-23",1],
+["augur1-dishes","AUGUR1-dishes (r81)","Sixth Sense Labs","2026-12-23",1],
 ["nova-3-2026-12-23","Nova-3 (December 23 update)","Deepgram","2026-12-23",0],
 ["gemini-helium-for-cyber","Gemini Helium for cyber","Google","2026-12-23",0],
 ["pangram-4-2","Pangram 4.2","Pangram Labs","2026-12-23",0],
@@ -1069,6 +1078,12 @@ const MODELS=[
 ["gpt-1","GPT-1","OpenAI","2018-06-11",1],
 ];
 const ANN={
+"trellis-2-turbo":"https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+"mobius-1":"https://huggingface.co/vllm-sr/mobius-1",
+"augur1-dishes":"https://huggingface.co/SextusSensus/augur1-dishes",
+"caspian-ocr-mini":"https://engineering.runpulse.com/caspian-ocr-mini",
+"ultra-ocr":"https://www.runpulse.com/blog/introducing-ultra-ocr",
+"minicpm-o-5-5":"https://github.com/OpenBMB/MiniCPM-o",
 "nova-3-2026-12-24":"https://developers.deepgram.com/changelog/2026/12/24",
 "nova-3-2026-12-23":"https://developers.deepgram.com/changelog/2026/12/23",
 "gemini-helium-for-cyber":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",

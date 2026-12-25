@@ -1,0 +1,137 @@
+{
+  "purpose": "Policy-required regression rows for repaired omissions; validated against index.html by the external run integrity script. Tests and policy unchanged.",
+  "entries": [
+    {
+      "slug": "trellis-2-turbo",
+      "name": "TRELLIS.2 Turbo",
+      "co": "Voyager",
+      "date": "2026-12-24",
+      "open": 1,
+      "ann": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+      "evidence_excerpts": [
+        "Today I'm launching TRELLIS.2 Turbo",
+        "December 24, 2026",
+        "512 shape flow",
+        "ours: distilled to 4 steps",
+        "license: mit"
+      ],
+      "supporting_urls": [
+        "https://x.com/j_h_h_3/status/2136244826853220837",
+        "https://jhh3.com/",
+        "https://voyager.so/",
+        "https://github.com/voyager-so/voyager-trellis",
+        "https://huggingface.co/api/models/voyager-so/TRELLIS.2-Turbo"
+      ],
+      "ownership_evidence": "Voyager site links its GitHub organization and identifies founder John Holliman in organization metadata; his personal site links Voyager and @j_h_h_3. HF organization links the same site and GitHub.",
+      "verification_notes": "X-owned oEmbed confirms December24 launch. Publisher model card identifies newly distilled 512 shape weights, so this is a trained derivative, not merely packaging. HF API confirms public ungated weight files. MIT."
+    },
+    {
+      "slug": "mobius-1",
+      "name": "MOBIUS-1",
+      "co": "vLLM-SR",
+      "date": "2026-12-24",
+      "open": 1,
+      "ann": "https://huggingface.co/vllm-sr/mobius-1",
+      "evidence_excerpts": [
+        "Meet MOBIUS-1",
+        "December 24, 2026",
+        "MOBIUS-1 (30B)",
+        "license: apache-2.0"
+      ],
+      "supporting_urls": [
+        "https://x.com/XunzhuoLiu/status/2135945117429350413",
+        "https://github.com/Xunzhuo",
+        "https://semantic-router.org/",
+        "https://huggingface.co/vllm-sr",
+        "https://huggingface.co/api/models/vllm-sr/mobius-1"
+      ],
+      "ownership_evidence": "Semantic Router Labs HF org links semantic-router.org and vllm-project; HF activity identifies Xunzhuo as model publisher. His GitHub profile identifies the lab and links @XunzhuoLiu.",
+      "verification_notes": "X-owned oEmbed establishes announcement day, not December22 HF creation date. Public ungated BF16 weights; FP8/INT4 are formats of same model. Existing vLLM-SR provider name retained."
+    },
+    {
+      "slug": "augur1-dishes",
+      "name": "AUGUR1-dishes (r81)",
+      "co": "Sixth Sense Labs",
+      "date": "2026-12-23",
+      "open": 1,
+      "ann": "https://huggingface.co/SextusSensus/augur1-dishes",
+      "evidence_excerpts": [
+        "AUGUR1-dishes, trained on that, is now open source.",
+        "December 23, 2026",
+        "AUGUR1-dishes (r81)",
+        "license: apache-2.0"
+      ],
+      "supporting_urls": [
+        "https://x.com/Sextus_Sensus/status/2135886768385790443",
+        "https://sixthsenselabs.xyz/",
+        "https://huggingface.co/SextusSensus",
+        "https://huggingface.co/api/models/SextusSensus/augur1-dishes"
+      ],
+      "ownership_evidence": "Publisher site footer links @Sextus_Sensus; HF organization identifies Sixth Sense Labs and links same site/social account.",
+      "verification_notes": "Dated official social announcement retrieved via X-owned oEmbed. Named trained robotics controller, simulation only. HF API lists public policy/bc.pt and policy/rl.pt. No checkpoints executed."
+    },
+    {
+      "slug": "caspian-ocr-mini",
+      "name": "Caspian OCR Mini",
+      "co": "Pulse Labs",
+      "date": "2026-12-23",
+      "open": 1,
+      "ann": "https://engineering.runpulse.com/caspian-ocr-mini",
+      "evidence_excerpts": [
+        "Today we're releasing Caspian OCR Mini, our first open-weight model.",
+        "December 23, 2026",
+        "Caspian OCR Mini",
+        "Open weights"
+      ],
+      "supporting_urls": [
+        "https://x.com/ritvikpandey21/status/2135887206099349934",
+        "https://www.runpulse.com/blog/pulse-seed-nfdg-venture",
+        "https://huggingface.co/pulse-ai/Caspian-OCR-Mini",
+        "https://github.com/Pulse-Software-Corp/caspian-ocr-mini",
+        "https://huggingface.co/api/models/pulse-ai/Caspian-OCR-Mini"
+      ],
+      "ownership_evidence": "Pulse corporate announcement identifies Ritvik Pandey as cofounder and CTO. His original announcement names Pulse Labs; engineering page links official HF and GitHub repositories, HF organization links runpulse.com.",
+      "verification_notes": "Resolves prior carry using CTO's dated announcement from X-owned oEmbed. December18 repository creation is not announcement date. Public ONNX weight files under Pulse Open-Weights Model License v1.2; open flag denotes downloadable, not unrestricted license."
+    },
+    {
+      "slug": "ultra-ocr",
+      "name": "Ultra OCR",
+      "co": "Pulse Labs",
+      "date": "2026-12-23",
+      "open": 0,
+      "ann": "https://www.runpulse.com/blog/introducing-ultra-ocr",
+      "evidence_excerpts": [
+        "December 23, 2026",
+        "Today we're releasing Ultra OCR, the flagship document OCR model from Pulse Labs."
+      ],
+      "supporting_urls": [
+        "https://engineering.runpulse.com/ultra-ocr",
+        "https://www.runpulse.com/research",
+        "https://docs.runpulse.com/"
+      ],
+      "ownership_evidence": "Pulse-owned news and research pages.",
+      "verification_notes": "Named model explicitly released in dated announcement; hosted Pulse API access. Distinct from Caspian OCR Mini, with no public Ultra OCR weights offered."
+    },
+    {
+      "slug": "minicpm-o-5-5",
+      "name": "MiniCPM-o 5.5",
+      "co": "OpenBMB",
+      "date": "2026-12-23",
+      "open": 0,
+      "ann": "https://github.com/OpenBMB/MiniCPM-o",
+      "evidence_excerpts": [
+        "2026-12-23",
+        "We release MiniCPM-o 5.5 API",
+        "model weights, code, and deployment guides are coming soon."
+      ],
+      "supporting_urls": [
+        "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/README.md",
+        "https://platform.modelbest.ai/console/docs/api/o5_5",
+        "https://www.modelbest.cn/en",
+        "https://huggingface.co/openbmb"
+      ],
+      "ownership_evidence": "ModelBest website identifies OpenBMB; publisher repository links ModelBest official API and identifies ModelBest/THUNLP developers. Existing OpenBMB company mapping retained.",
+      "verification_notes": "Dated repository News entry explicitly names new native full-duplex multimodal model. Open-source release image alt text says weights coming soon, so open=0 despite general license text for older models. API guide is JS-only; raw publisher README supplies name/date/access evidence."
+    }
+  ]
+}
