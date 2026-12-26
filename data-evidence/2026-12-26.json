@@ -1,0 +1,111 @@
+{
+  "purpose": "Policy-required regression rows for repaired omissions; verified against index.html by external integrity script. Tests and policy unchanged.",
+  "entries": [
+    {
+      "slug": "ling-3-3-flash",
+      "name": "Ling-3.3-flash",
+      "co": "Ant Group",
+      "date": "2026-12-25",
+      "open": 1,
+      "ann": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "evidence_excerpts": [
+        "Today we’re open-sourcing Ling-3.3-flash",
+        "December 25, 2026",
+        "license: mit"
+      ],
+      "supporting_urls": [
+        "https://x.com/AntLingAGI/status/2136548667024883920",
+        "https://github.com/inclusionAI/ling-cookbook/blob/main/README.md",
+        "https://www.ant-ling.com",
+        "https://huggingface.co/api/models/inclusionAI/Ling-3.3-flash"
+      ],
+      "ownership_evidence": "Publisher Ling Cookbook explicitly links inclusionAI Hugging Face, ant-ling.com and @AntLingAGI.",
+      "verification_notes": "Publisher X oEmbed dates the announcement December25 UTC, earlier than December26 press coverage and API availability. Public ungated safetensors; MIT. Existing Ant Group mapping retained."
+    },
+    {
+      "slug": "minico-m1-1",
+      "name": "Minico M1.1",
+      "co": "Mincofficial",
+      "date": "2026-12-25",
+      "open": 1,
+      "ann": "https://huggingface.co/Mincofficial/Minico-M1.1",
+      "evidence_excerpts": [
+        "Introducing Minico M1.1",
+        "December 25, 2026",
+        "Open weights",
+        "Fine-tuning on about 91,000 examples"
+      ],
+      "supporting_urls": [
+        "https://x.com/morriszdweck/status/2136584111867171065",
+        "https://minico.mincoffical.codes",
+        "https://huggingface.co/api/models/Mincofficial/Minico-M1.1"
+      ],
+      "ownership_evidence": "Project site links both Mincofficial Hugging Face and @morriszdweck; model card links back to site.",
+      "verification_notes": "Dated original announcement via X-owned oEmbed. Distinct named fine-tune with further training and public ungated safetensors under LFM Open License v1.0. GGUF/MLX/ONNX formats not separate models."
+    },
+    {
+      "slug": "sherryomni-1-0",
+      "name": "SherryOmni 1.0",
+      "co": "Valendra",
+      "date": "2026-12-25",
+      "open": 1,
+      "ann": "https://huggingface.co/valendra/sherryomni-1.0",
+      "evidence_excerpts": [
+        "Introducing SherryOmni 1.0.",
+        "December 25, 2026",
+        "Download the BF16 weights",
+        "license_name: mit-and-apache-2.0"
+      ],
+      "supporting_urls": [
+        "https://x.com/josegarciaor/status/2136378763428639101",
+        "https://huggingface.co/valendra",
+        "https://huggingface.co/JoseCarlosGarcia95",
+        "https://valendra.tech/en",
+        "https://huggingface.co/api/models/valendra/sherryomni-1.0"
+      ],
+      "ownership_evidence": "Valendra corporate site links its verified HF organization. Model card names José Carlos García Ortega; organization activity links JoseCarlosGarcia95, whose profile links @josegarciaor.",
+      "verification_notes": "Original X announcement retrieved via publisher oEmbed dates December25, not earlier repository creation. Named trained speech interface for Qwen4; public ungated full BF16 and acoustic weights, mixed MIT/Apache licensing. FP8/NVFP4 are formats."
+    },
+    {
+      "slug": "drex-max-v2-5",
+      "name": "Drex Max v2.5",
+      "co": "Nace.AI",
+      "date": "2026-12-24",
+      "open": 0,
+      "ann": "https://www.nace.ai/blog/drex-max-v2-5",
+      "evidence_excerpts": [
+        "Blog · Dec 24, 2026",
+        "Drex Max v2.5 is available in the Nace API today.",
+        "drex-latest",
+        "2026-12-24"
+      ],
+      "supporting_urls": [
+        "https://console.nace.ai/docs/drex/reference/models",
+        "https://www.nace.ai/blog"
+      ],
+      "ownership_evidence": "Nace-owned news page and API console documentation cross-linked from official website.",
+      "verification_notes": "Dated model launch agrees with official API model release table. Named multimodal decision-model upgrade also selected behind unchanged drex-latest alias. Hosted API only; no public weights announced."
+    },
+    {
+      "slug": "minico-m2",
+      "name": "Minico M2",
+      "co": "Mincofficial",
+      "date": "2026-12-13",
+      "open": 1,
+      "ann": "https://huggingface.co/Mincofficial/Minico-M2-1.7B",
+      "evidence_excerpts": [
+        "Introducing Minico M2",
+        "December 13, 2026",
+        "Open weights",
+        "LFM Open License v1.0"
+      ],
+      "supporting_urls": [
+        "https://x.com/morriszdweck/status/2131948617267302502",
+        "https://minico.mincoffical.codes",
+        "https://huggingface.co/api/models/Mincofficial/Minico-M2-1.7B"
+      ],
+      "ownership_evidence": "Same project-site crosslinks establish Morris Dweck/Mincofficial as publisher.",
+      "verification_notes": "X-owned oEmbed establishes public named launch December13. Model card describes post-training and merged adapter; public ungated safetensors under LFM Open License v1.0. Previous unknown-provider Kestrel Alpha testing is not a distinct verified release. In-window omission repaired despite newer stored entries."
+    }
+  ]
+}
